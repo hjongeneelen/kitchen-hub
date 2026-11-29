@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-11-27T16:15:34.310558+00:00",
+  "updated_at": "2026-11-29T15:11:56.605875+00:00",
   "deals": [
     {
       "productnaam": "Knorr Champignon roomsaus",
@@ -32,10 +32,10 @@
       "categorie": null
     },
     {
-      "productnaam": "Ambi Pur Toiletreiniger active gel hibiscus",
+      "productnaam": "Robijn Vloeibaar wasmiddel color",
       "korting_tekst": "-67% KORTING",
-      "actieprijs": 1.26,
-      "inhoud_waarde": 750,
+      "actieprijs": 8.32,
+      "inhoud_waarde": 2600,
       "inhoud_unit": "ml",
       "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
       "categorie": null
@@ -50,12 +50,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Vintastic Schoonmaakazijn lavendel 100% natuurlijk",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 0.49,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
+      "productnaam": "Wagner Airfryer snack salami",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 195,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 25 nov. t/m wo. 2 dec",
       "categorie": null
     }
   ]

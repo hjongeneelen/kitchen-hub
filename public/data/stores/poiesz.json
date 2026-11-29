@@ -2,15 +2,159 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-11-27T16:15:34.313277+00:00",
+  "updated_at": "2026-11-29T15:11:56.606824+00:00",
   "deals": [
+    {
+      "productnaam": "Verstegen Mix voor Gyros",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.1,
+      "inhoud_waarde": 70,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Zwarte Peper",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 2.83,
+      "inhoud_waarde": 160,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Mix voor Shoarma",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.76,
+      "inhoud_waarde": 170,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Zwarte Peper Gemalen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.23,
+      "inhoud_waarde": 38,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Knoflook Peper met Molen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.46,
+      "inhoud_waarde": 28,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Zwarte Peper met Molen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Knoflookpoeder",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 50,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Knoflook met Molen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 43,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Zwarte Peper",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 0.93,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Knoflookpoeder",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.83,
+      "inhoud_waarde": 190,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Biologische Zwarte Peper met Molen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 38,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Mix voor Shoarma",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 60,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Mix voor Mosselen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.66,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen kruidenmix kip kebab",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 0.53,
+      "inhoud_waarde": 30,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Mix voor Mosselen",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 0.53,
+      "inhoud_waarde": 10,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
     {
       "productnaam": "Sense Cholesterol Verlagend",
       "korting_tekst": "-63% KORTING",
       "actieprijs": 1.0,
       "inhoud_waarde": 250,
       "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Chocolate Cookie",
+      "korting_tekst": "-63% KORTING",
+      "actieprijs": 0.38,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     },
     {
@@ -19,7 +163,7 @@
       "actieprijs": 0.33,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     },
     {
@@ -29,6 +173,42 @@
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Anti-Caries Peuter Tandpasta",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.72,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Anti-Caries Tandpasta",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.96,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Anti-Caries Junior Tandpasta",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.4,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Sensitive Professional Tandpasta",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 3.0,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     },
     {
@@ -46,7 +226,7 @@
       "actieprijs": 1.0,
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 22 nov. t/m za. 28 nov",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     }
   ]
