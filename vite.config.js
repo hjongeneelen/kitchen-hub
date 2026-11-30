@@ -4,8 +4,8 @@ import { VitePWA } from 'vite-plugin-pwa'
 import { recipeEditorApi } from './vite-plugins/recipeEditorApi.js'
 
 // Change this to match your GitHub repository name, e.g. '/kitchen-hub/'.
-// If deploying to a user/org page (username.github.io), set this to '/'.
-const REPO_NAME = '/kitchen-hub/'
+// If deploying to a user/org page (username.github.io) or a dedicated Docker origin, set VITE_BASE_PATH='/'.
+const REPO_NAME = process.env.VITE_BASE_PATH || '/kitchen-hub/'
 
 export default defineConfig({
   plugins: [

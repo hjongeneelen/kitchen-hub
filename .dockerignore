@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.github
+backend
+_fridge
+llm.config.json
+llm.config.example.json
+fridge.json
+preferences.json
+.DS_Store
+*.local

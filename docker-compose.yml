@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: kitchen-hub:latest
+    container_name: kitchen-hub
+    ports:
+      - "127.0.0.1:8089:8080"
+    restart: unless-stopped
