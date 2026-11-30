@@ -2,7 +2,7 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-11-29T15:11:56.607845+00:00",
+  "updated_at": "2026-11-30T18:31:58.618954+00:00",
   "deals": [
     {
       "productnaam": "Robijn Geurbuiltje intense morgenfris",
@@ -14,38 +14,56 @@
       "categorie": null
     },
     {
-      "productnaam": "Melkunie Halfvolle vanille yoghurt",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.79,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Melkunie Milde volle yoghurt",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 0.79,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Melkunie Halfvolle yoghurt mild",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 0.79,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
       "productnaam": "Milka Oreo sandwich",
       "korting_tekst": "-55% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": 92,
       "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Milka Sandwich LU",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 87,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Milka Melkcreme",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Paturain Roomkaas walnoot amandel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Swiffer Duster navul",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.83,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Ambi Pur 3volution navulling thai orchidee",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.1,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "ml",
       "geldig_tekst": null,
       "categorie": null
     }

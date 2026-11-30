@@ -2,80 +2,8 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-11-29T15:11:56.609458+00:00",
+  "updated_at": "2026-11-30T18:31:58.622426+00:00",
   "deals": [
-    {
-      "productnaam": "Marcel's Green Soap Keuken spray Sinaasappel & Jasmijn",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Allesreiniger Sinaasappel & Jasmijn",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Allesreiniger Sandelwood & Kardomom",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Allesreiniger Sandelwood & Kardamom",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Gesuikerde donuts",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.2,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dettol Handzeep hydraterend aloe vera",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dettol Wasgel original",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Allesreiniger Spray Navulling",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.24,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
     {
       "productnaam": "PLUS Gedecoreerde donuts Fairtrade cacao",
       "korting_tekst": "-60% KORTING",
@@ -86,72 +14,9 @@
       "categorie": null
     },
     {
-      "productnaam": "Marcel's Green Soap Vaatwastabletten all-in-one",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 4.4,
-      "inhoud_waarde": 481,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Afwasmiddel Lemon & Bergamot Navulling",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.32,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Afwasmiddel Navulling Sinaasappel",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.32,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dettol Navulverpakking handzeep aloe vera",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.92,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Schoonmaakdoekjes Patchouli",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.44,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marcel's Green Soap Afwasmiddel Sinaasappel & Jasmijn",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.4,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "PLUS Donut Aardbei",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 0.32,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B iO UC Black opzetborstel",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 19.2,
       "inhoud_waarde": null,
       "inhoud_unit": null,
       "geldig_tekst": "t/m 01-12-2026",
@@ -172,15 +37,6 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 315,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 01-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Opzetborstel cross action",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 11.2,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
       "geldig_tekst": "t/m 01-12-2026",
       "categorie": null
     },
@@ -221,7 +77,7 @@
       "categorie": null
     },
     {
-      "productnaam": "Unox Unox Knaks Rund 400G",
+      "productnaam": "Unox Magere party knaks",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 2.29,
       "inhoud_waarde": 400,
@@ -230,11 +86,182 @@
       "categorie": null
     },
     {
-      "productnaam": "Unox Magere party knaks",
-      "korting_tekst": "-54% KORTING",
+      "productnaam": "Unox Kip party knaks",
+      "korting_tekst": "-52% KORTING",
       "actieprijs": 2.29,
       "inhoud_waarde": 400,
       "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea green",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea green lemon",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea sparkling zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea green strawberry",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea peach zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea lemon",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea sparkling",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea sparkling green citrus zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea peach",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea green mango zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea green zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "PLUS Korenlanders Rustiek baguette zout&peper",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bavaria 0.0% Wit",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.53,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zeepvrije Shampoo Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.0,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zeepvrije Was & Badgel Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.0,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Waterwipes Babydoekjes",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.1,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zink Billencr�me Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.5,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Waterwipes Babydoekjes 3x48 stuks",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.5,
+      "inhoud_waarde": 48,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m 01-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zachte Body Lotion Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.0,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "ml",
       "geldig_tekst": "t/m 01-12-2026",
       "categorie": null
     }
