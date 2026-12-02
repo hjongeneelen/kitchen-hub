@@ -2,8 +2,17 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-11-30T18:31:58.621524+00:00",
+  "updated_at": "2026-12-02T01:24:39.292041+00:00",
   "deals": [
+    {
+      "productnaam": "Gouda's Glorie Volle Pond",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
     {
       "productnaam": "Elmex Anti-Caries Tandpasta",
       "korting_tekst": "-60% KORTING",
@@ -73,6 +82,24 @@
       "actieprijs": 1.12,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Gouda's Glorie Halvarine",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Snoeptomaten",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.64,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
       "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     }

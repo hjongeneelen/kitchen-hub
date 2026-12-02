@@ -2,68 +2,86 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-11-30T18:31:58.618954+00:00",
+  "updated_at": "2026-12-02T01:24:39.291377+00:00",
   "deals": [
     {
-      "productnaam": "Robijn Geurbuiltje intense morgenfris",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 1.38,
-      "inhoud_waarde": 3,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Milka Oreo sandwich",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 92,
-      "inhoud_unit": "gram",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Milka Sandwich LU",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 87,
-      "inhoud_unit": "gram",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Milka Melkcreme",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "gram",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Paturain Roomkaas walnoot amandel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Swiffer Duster navul",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.83,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": null,
-      "categorie": null
-    },
-    {
-      "productnaam": "Ambi Pur 3volution navulling thai orchidee",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.1,
-      "inhoud_waarde": 20,
+      "productnaam": "Chocomel Chocolademelk 0%",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Chocomel Chocolademelk halfvol",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Chocomel Chocolademelk vol",
+      "korting_tekst": "-64% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Coca-Cola Zero cherry",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Coca-Cola Zero 4 x 50cl",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.56,
+      "inhoud_waarde": 2000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Coca-Cola Regular",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.56,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Santa Maria Tortilla chips nacho",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.13,
+      "inhoud_waarde": 185,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Palmolive Douchegel natural orchidee",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.95,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Santa Maria Burrito seasoningmix",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.48,
+      "inhoud_waarde": 28,
+      "inhoud_unit": "gram",
       "geldig_tekst": null,
       "categorie": null
     }

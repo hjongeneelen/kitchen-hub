@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-11-30T18:31:58.619938+00:00",
+  "updated_at": "2026-12-02T01:24:39.290147+00:00",
   "deals": [
     {
       "productnaam": "Chocomel Chocolademelk halfvol",
@@ -163,24 +163,6 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 1 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Silvo Mix voor speklapjes",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.69,
-      "inhoud_waarde": 22,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 1 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Silvo Mix voor biefstuk",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.69,
-      "inhoud_waarde": 12,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 1 dec",
       "categorie": null
     },

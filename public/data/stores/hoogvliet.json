@@ -2,13 +2,22 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-11-30T18:31:58.617823+00:00",
+  "updated_at": "2026-12-02T01:24:39.289520+00:00",
   "deals": [
     {
       "productnaam": "Knorr Champignon roomsaus",
       "korting_tekst": "-68% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Omo Wasmiddel kleur grootverpakking",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 10.99,
+      "inhoud_waarde": 3750,
       "inhoud_unit": "ml",
       "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
       "categorie": null
@@ -54,24 +63,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.69,
       "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Verstegen kruidenmix voor kip",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.45,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Magere Kwark Vanille",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.15,
-      "inhoud_waarde": 500,
       "inhoud_unit": "gram",
       "geldig_tekst": "wo. 25 nov. t/m di. 1 dec",
       "categorie": null
