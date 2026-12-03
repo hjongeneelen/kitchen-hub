@@ -2,31 +2,31 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-02T01:24:39.294141+00:00",
+  "updated_at": "2026-12-03T06:25:08.086689+00:00",
   "deals": [
     {
-      "productnaam": "Sportlife Peppermint Suikervrije kauwgom 4 x 18 g",
+      "productnaam": "Jumbo Aardappelen Kruimig/ Stamppot 600 g",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 18,
+      "actieprijs": 0.78,
+      "inhoud_waarde": 600,
       "inhoud_unit": "gram",
       "geldig_tekst": null,
       "categorie": null
     },
     {
-      "productnaam": "Dr. Oetker Big Americans Pizza Supreme 455 g",
+      "productnaam": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 455,
+      "actieprijs": 1.65,
+      "inhoud_waarde": 550,
       "inhoud_unit": "gram",
       "geldig_tekst": null,
       "categorie": null
     },
     {
-      "productnaam": "Dr. Oetker Big Americans Pizza BBQ Chicken 460 g",
+      "productnaam": "Jumbo Gesneden Andijvie 400 g",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 460,
+      "actieprijs": 0.95,
+      "inhoud_waarde": 400,
       "inhoud_unit": "gram",
       "geldig_tekst": null,
       "categorie": null
