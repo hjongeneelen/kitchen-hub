@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:25:08.086837+00:00",
+  "generated_at": "2026-12-04T14:25:25.216143+00:00",
   "stores": [
     {
       "slug": "aldi",
@@ -9,53 +9,53 @@
       "updated_at": "2026-11-08T12:51:48.398569+00:00"
     },
     {
-      "slug": "dirk",
-      "name": "Dirk",
+      "slug": "dekamarkt",
+      "name": "Dekamarkt",
       "mode": "scan",
-      "deal_count": 33,
-      "updated_at": "2026-12-02T01:24:39.290147+00:00"
+      "deal_count": 8,
+      "updated_at": "2026-12-04T14:25:25.211520+00:00"
     },
     {
       "slug": "plus",
       "name": "Plus",
       "mode": "scan",
-      "deal_count": 123,
-      "updated_at": "2026-12-03T06:25:08.082447+00:00"
+      "deal_count": 78,
+      "updated_at": "2026-12-04T14:25:25.212279+00:00"
     },
     {
       "slug": "hoogvliet",
       "name": "Hoogvliet",
       "mode": "scan",
-      "deal_count": 29,
-      "updated_at": "2026-12-03T06:25:08.084390+00:00"
+      "deal_count": 16,
+      "updated_at": "2026-12-04T14:25:25.213359+00:00"
     },
     {
-      "slug": "dekamarkt",
-      "name": "Dekamarkt",
+      "slug": "dirk",
+      "name": "Dirk",
       "mode": "scan",
-      "deal_count": 23,
-      "updated_at": "2026-12-03T06:25:08.085084+00:00"
+      "deal_count": 46,
+      "updated_at": "2026-12-04T14:25:25.213950+00:00"
     },
     {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
-      "deal_count": 14,
-      "updated_at": "2026-12-03T06:25:08.085646+00:00"
+      "deal_count": 11,
+      "updated_at": "2026-12-04T14:25:25.214684+00:00"
+    },
+    {
+      "slug": "jumbo",
+      "name": "Jumbo",
+      "mode": "scan",
+      "deal_count": 33,
+      "updated_at": "2026-12-04T14:25:25.215185+00:00"
     },
     {
       "slug": "albert-heijn",
       "name": "Albert Heijn",
       "mode": "scan",
       "deal_count": 8,
-      "updated_at": "2026-12-03T06:25:08.086306+00:00"
-    },
-    {
-      "slug": "jumbo",
-      "name": "Jumbo",
-      "mode": "scan",
-      "deal_count": 3,
-      "updated_at": "2026-12-03T06:25:08.086689+00:00"
+      "updated_at": "2026-12-04T14:25:25.215840+00:00"
     }
   ]
 }

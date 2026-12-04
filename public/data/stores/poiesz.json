@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-03T06:25:08.085646+00:00",
+  "updated_at": "2026-12-04T14:25:25.214684+00:00",
   "deals": [
     {
       "productnaam": "Gouda's Glorie Volle Pond",
@@ -100,33 +100,6 @@
       "actieprijs": 1.64,
       "inhoud_waarde": 500,
       "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Slagerskwaliteit Kipreepjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Rosewood Steak bites rundvlees kabeljauw",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.38,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Rosewood Hondensnack Steak sticks met rund en kabe...",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.41,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
       "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     }
