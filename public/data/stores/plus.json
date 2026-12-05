@@ -2,15 +2,15 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-04T14:25:25.212279+00:00",
+  "updated_at": "2026-12-05T15:16:53.249128+00:00",
   "deals": [
     {
       "productnaam": "NALYS Toiletpapier Soft Mega Pack",
       "korting_tekst": "-67% KORTING",
       "actieprijs": 5.32,
-      "inhoud_waarde": 24,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -19,7 +19,7 @@
       "actieprijs": 2.64,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -28,7 +28,7 @@
       "actieprijs": 2.64,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -37,7 +37,7 @@
       "actieprijs": 1.26,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -46,16 +46,16 @@
       "actieprijs": 2.88,
       "inhoud_waarde": 125,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Soft Creme",
+      "productnaam": "Nivea Soft Cr�me",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 1.6,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -64,7 +64,7 @@
       "actieprijs": 2.12,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -73,34 +73,34 @@
       "actieprijs": 5.0,
       "inhoud_waarde": 100,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
       "productnaam": "Nivea 3-In-1 Verzachtende Reinigingsdoekjes",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 1.64,
-      "inhoud_waarde": 25,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Douchegel cool kick",
+      "productnaam": "Nivea Douchegel cool kick",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo spray sport",
+      "productnaam": "Nivea Deo spray sport",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -109,16 +109,16 @@
       "actieprijs": 2.4,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Douchegel sport",
+      "productnaam": "Nivea Douchegel sport",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -127,7 +127,7 @@
       "actieprijs": 2.32,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -136,52 +136,52 @@
       "actieprijs": 2.32,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo spray fresh active",
+      "productnaam": "Nivea Deo spray fresh active",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo roller dry impact",
+      "productnaam": "Nivea Deo roller dry impact",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.32,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo spray dry impact",
+      "productnaam": "Nivea Deo spray dry impact",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo spray invisible black&white",
+      "productnaam": "Nivea Deo spray invisible black&white",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo roller invisible black&white",
+      "productnaam": "Nivea Deo roller invisible black&white",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.32,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -190,25 +190,25 @@
       "actieprijs": 2.32,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo roller fresh active",
+      "productnaam": "Nivea Deo roller fresh active",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.32,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Deo spray cool kick",
+      "productnaam": "Nivea Deo spray cool kick",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.32,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -217,16 +217,16 @@
       "actieprijs": 2.32,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Protect & Care Douchegel",
+      "productnaam": "Nivea Protect & Care Douchegel",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.28,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -235,7 +235,7 @@
       "actieprijs": 3.4,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -244,25 +244,25 @@
       "actieprijs": 3.4,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Douchegel sensitive",
+      "productnaam": "Nivea Douchegel sensitive",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.4,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Douchegel energy",
+      "productnaam": "Nivea Douchegel energy",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 1.32,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -271,7 +271,7 @@
       "actieprijs": 5.8,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -280,25 +280,25 @@
       "actieprijs": 2.6,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Essentials Dagcreme 24H Voedend Spf15",
+      "productnaam": "Nivea Essentials Dagcr�me 24H Voedend Spf15",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 4.8,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Essentials Dagcreme + 24H Hydra SPF15",
+      "productnaam": "Nivea Essentials Dagcr�me + 24H Hydra SPF15",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 4.8,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -307,16 +307,16 @@
       "actieprijs": 4.64,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Gezichtscreme Sensitive",
+      "productnaam": "Nivea Gezichtscreme Sensitive",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 7.2,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -325,16 +325,16 @@
       "actieprijs": 2.8,
       "inhoud_waarde": 100,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea For Men Creme Blik",
+      "productnaam": "Nivea Cr�me Blik",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 4.28,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -343,7 +343,7 @@
       "actieprijs": 3.2,
       "inhoud_waarde": 400,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -352,7 +352,7 @@
       "actieprijs": 3.2,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -361,7 +361,7 @@
       "actieprijs": 3.2,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -370,43 +370,43 @@
       "actieprijs": 3.2,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Creme Blik",
+      "productnaam": "Nivea Cr�me Blik",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.0,
       "inhoud_waarde": 150,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
       "productnaam": "Nivea Sensitive Reinigingsdoekjes",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.0,
-      "inhoud_waarde": 25,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Douchecreme creme care",
+      "productnaam": "Nivea Douchecr�me cr�me care",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.0,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Creme Soft Douchecreme",
+      "productnaam": "Nivea Cr�me Soft Douchecr�me",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.0,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -415,7 +415,7 @@
       "actieprijs": 2.2,
       "inhoud_waarde": 50,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -424,16 +424,16 @@
       "actieprijs": 2.2,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Cashmere Douchecreme",
+      "productnaam": "Nivea Cashmere Douchecr�me",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 2.2,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -442,7 +442,7 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -451,7 +451,7 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -460,7 +460,7 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -469,7 +469,7 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -478,7 +478,7 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -487,7 +487,7 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -496,7 +496,7 @@
       "actieprijs": 1.88,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -505,7 +505,7 @@
       "actieprijs": 1.88,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -514,7 +514,7 @@
       "actieprijs": 1.84,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -523,7 +523,7 @@
       "actieprijs": 1.8,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -532,7 +532,7 @@
       "actieprijs": 1.72,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -541,7 +541,7 @@
       "actieprijs": 1.6,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -550,7 +550,7 @@
       "actieprijs": 1.48,
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -559,7 +559,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -568,7 +568,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -577,7 +577,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -586,7 +586,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -595,7 +595,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -604,7 +604,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -613,7 +613,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -622,7 +622,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -631,7 +631,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -640,7 +640,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -649,7 +649,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -658,16 +658,16 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 200,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
       "productnaam": "Blue Wonder Desinfectie reiniger doekjes",
       "korting_tekst": "-55% KORTING",
       "actieprijs": 2.25,
-      "inhoud_waarde": 72,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -676,7 +676,7 @@
       "actieprijs": 1.99,
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -685,7 +685,7 @@
       "actieprijs": 1.2,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -694,7 +694,7 @@
       "actieprijs": 1.3,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     },
     {
@@ -703,7 +703,7 @@
       "actieprijs": 1.5,
       "inhoud_waarde": 400,
       "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "geldig_tekst": "t/m 08-12-2026",
       "categorie": null
     }
   ]

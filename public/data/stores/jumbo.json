@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-04T14:25:25.215185+00:00",
+  "updated_at": "2026-12-05T15:16:53.252149+00:00",
   "deals": [
     {
       "productnaam": "Conimex Kruidenmix Krokant Knoflook & Gember 47g",
@@ -287,15 +287,6 @@
       "productnaam": "Grand'Italia Ovensaus Lasagne 600 g",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.49,
-      "inhoud_waarde": 600,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Jumbo Aardappelen Kruimig/ Stamppot 600 g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.78,
       "inhoud_waarde": 600,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 8 dec",

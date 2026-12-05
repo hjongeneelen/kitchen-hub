@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-04T14:25:25.214684+00:00",
+  "updated_at": "2026-12-05T15:16:53.251561+00:00",
   "deals": [
     {
       "productnaam": "Gouda's Glorie Volle Pond",
@@ -14,18 +14,45 @@
       "categorie": null
     },
     {
-      "productnaam": "Elmex Anti-Caries Tandpasta",
+      "productnaam": "Elmex Anti-Caries Peuter Tandpasta",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.08,
+      "actieprijs": 1.83,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     },
     {
+      "productnaam": "Colgate Tandpasta Triple Action Xtrafresh",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.16,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Triple Action Whitening Tandpasta",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.16,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Sensi Professional Xtra Soft",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 2.04,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Elmex Anti-Caries Junior Tandpasta",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.45,
+      "actieprijs": 1.49,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
@@ -41,45 +68,18 @@
       "categorie": null
     },
     {
-      "productnaam": "Elmex Sensi Professional Xtra Soft",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elmex Anti-Caries Peuter Tandpasta",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.78,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Elmex Sensitive Tandspoeling",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.7,
+      "actieprijs": 2.74,
       "inhoud_waarde": 400,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
       "categorie": null
     },
     {
-      "productnaam": "Colgate Tandpasta Triple Action Xtrafresh",
+      "productnaam": "Elmex Anti-Caries Tandpasta",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.12,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Colgate Triple Action Whitening Tandpasta",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.12,
+      "actieprijs": 2.16,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 29 nov. t/m za. 5 dec",

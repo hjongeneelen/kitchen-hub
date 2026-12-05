@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-04T14:25:25.216143+00:00",
+  "generated_at": "2026-12-05T15:16:53.253634+00:00",
   "stores": [
-    {
-      "slug": "aldi",
-      "name": "Aldi",
-      "mode": "scan",
-      "deal_count": 1,
-      "updated_at": "2026-11-08T12:51:48.398569+00:00"
-    },
     {
       "slug": "dekamarkt",
       "name": "Dekamarkt",
       "mode": "scan",
       "deal_count": 8,
-      "updated_at": "2026-12-04T14:25:25.211520+00:00"
+      "updated_at": "2026-12-05T15:16:53.248344+00:00"
     },
     {
       "slug": "plus",
       "name": "Plus",
       "mode": "scan",
       "deal_count": 78,
-      "updated_at": "2026-12-04T14:25:25.212279+00:00"
+      "updated_at": "2026-12-05T15:16:53.249128+00:00"
     },
     {
       "slug": "hoogvliet",
       "name": "Hoogvliet",
       "mode": "scan",
       "deal_count": 16,
-      "updated_at": "2026-12-04T14:25:25.213359+00:00"
+      "updated_at": "2026-12-05T15:16:53.250189+00:00"
     },
     {
       "slug": "dirk",
       "name": "Dirk",
       "mode": "scan",
       "deal_count": 46,
-      "updated_at": "2026-12-04T14:25:25.213950+00:00"
+      "updated_at": "2026-12-05T15:16:53.250773+00:00"
     },
     {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
       "deal_count": 11,
-      "updated_at": "2026-12-04T14:25:25.214684+00:00"
+      "updated_at": "2026-12-05T15:16:53.251561+00:00"
     },
     {
       "slug": "jumbo",
       "name": "Jumbo",
       "mode": "scan",
-      "deal_count": 33,
-      "updated_at": "2026-12-04T14:25:25.215185+00:00"
+      "deal_count": 32,
+      "updated_at": "2026-12-05T15:16:53.252149+00:00"
     },
     {
       "slug": "albert-heijn",
       "name": "Albert Heijn",
       "mode": "scan",
       "deal_count": 8,
-      "updated_at": "2026-12-04T14:25:25.215840+00:00"
+      "updated_at": "2026-12-05T15:16:53.252872+00:00"
+    },
+    {
+      "slug": "aldi",
+      "name": "Aldi",
+      "mode": "scan",
+      "deal_count": 1,
+      "updated_at": "2026-12-05T15:16:53.253413+00:00"
     }
   ]
 }

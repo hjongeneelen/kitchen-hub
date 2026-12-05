@@ -2,15 +2,15 @@
   "store": "Aldi",
   "slug": "aldi",
   "mode": "scan",
-  "updated_at": "2026-11-08T12:51:48.398569+00:00",
+  "updated_at": "2026-12-05T15:16:53.253413+00:00",
   "deals": [
     {
-      "productnaam": "GOUD GEBAKKEN Low carb crackers",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 3,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "klik voor datum",
+      "productnaam": "Crunchy kruidnootjespasta",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 6 dec",
       "categorie": null
     }
   ]
