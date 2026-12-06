@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-05T15:16:53.250773+00:00",
+  "updated_at": "2026-12-06T15:19:48.833729+00:00",
   "deals": [
     {
       "productnaam": "Omo Vloeibaar wasmiddel kleur 20 wasbeurten",
@@ -10,6 +10,15 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 8 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "WC-Eend Toiletblok aqua blue 4 in 1",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null
     },
@@ -163,6 +172,15 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 550,
       "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 8 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Basmatirijst",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.89,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null
     },

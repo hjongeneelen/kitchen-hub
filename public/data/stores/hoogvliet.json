@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-05T15:16:53.250189+00:00",
+  "updated_at": "2026-12-06T15:19:48.832886+00:00",
   "deals": [
     {
       "productnaam": "Witte Reus Toiletblok self active hygiene",
@@ -24,7 +24,7 @@
     },
     {
       "productnaam": "Calve Pindakaas creamy",
-      "korting_tekst": "-59% KORTING",
+      "korting_tekst": "-60% KORTING",
       "actieprijs": 2.49,
       "inhoud_waarde": 350,
       "inhoud_unit": "gram",
@@ -68,19 +68,19 @@
       "categorie": null
     },
     {
-      "productnaam": "Pringles Sour cream",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.59,
-      "inhoud_waarde": 40,
+      "productnaam": "Calve Pindakaas light",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 350,
       "inhoud_unit": "gram",
       "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
       "categorie": null
     },
     {
-      "productnaam": "Calve Pindakaas light",
+      "productnaam": "Pringles Sour cream",
       "korting_tekst": "-54% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 350,
+      "actieprijs": 0.59,
+      "inhoud_waarde": 40,
       "inhoud_unit": "gram",
       "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
       "categorie": null
@@ -113,6 +113,24 @@
       "categorie": null
     },
     {
+      "productnaam": "Sheba Mini filets traiteur",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Sheba Soup met tonijn",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 160,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Jack Link`s Beef jerky sweet & hot",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.99,
@@ -132,15 +150,6 @@
     },
     {
       "productnaam": "Dreft Geurboosters white eternal garden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.99,
-      "inhoud_waarde": 720,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dreft Geurboosters pinketernal garden",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 4.99,
       "inhoud_waarde": 720,
