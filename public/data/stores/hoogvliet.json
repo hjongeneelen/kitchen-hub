@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-06T15:19:48.832886+00:00",
+  "updated_at": "2026-12-07T18:38:05.925735+00:00",
   "deals": [
     {
       "productnaam": "Witte Reus Toiletblok self active hygiene",
@@ -23,33 +23,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Calve Pindakaas creamy",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 350,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dreft Wasmiddel dark",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 4.99,
-      "inhoud_waarde": 945,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dreft Wasmiddel kleur",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 4.99,
-      "inhoud_waarde": 945,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Pringles Hot & spicy",
       "korting_tekst": "-56% KORTING",
       "actieprijs": 0.59,
@@ -63,15 +36,6 @@
       "korting_tekst": "-56% KORTING",
       "actieprijs": 7.08,
       "inhoud_waarde": 480,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Calve Pindakaas light",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 350,
       "inhoud_unit": "gram",
       "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
       "categorie": null
@@ -140,20 +104,29 @@
       "categorie": null
     },
     {
-      "productnaam": "Magnum Pistache pint",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.99,
-      "inhoud_waarde": 440,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Dreft Geurboosters white eternal garden",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 4.99,
       "inhoud_waarde": 720,
       "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Dreft Geurboosters pinketernal garden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.99,
+      "inhoud_waarde": 720,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verstegen Molen Italiaanse kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.7,
+      "inhoud_waarde": 25,
+      "inhoud_unit": "gram",
       "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
       "categorie": null
     }

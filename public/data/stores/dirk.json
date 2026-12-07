@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-06T15:19:48.833729+00:00",
+  "updated_at": "2026-12-07T18:38:05.928018+00:00",
   "deals": [
     {
       "productnaam": "Omo Vloeibaar wasmiddel kleur 20 wasbeurten",
@@ -10,15 +10,6 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "WC-Eend Toiletblok aqua blue 4 in 1",
-      "korting_tekst": "-62% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null
     },
@@ -41,6 +32,15 @@
       "categorie": null
     },
     {
+      "productnaam": "WC-Eend Wc gel Lavendel",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 8 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Oatly Haverdrank matcha",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 1.49,
@@ -59,17 +59,17 @@
       "categorie": null
     },
     {
-      "productnaam": "Hak Appelmoes met een vleugje kaneel",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 360,
-      "inhoud_unit": "gram",
+      "productnaam": "WC-Eend Wc gel ocean",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null
     },
     {
-      "productnaam": "WC-Eend Wc gel ocean",
-      "korting_tekst": "-58% KORTING",
+      "productnaam": "WC-Eend Toiletreiniger extra parfum pine fresh",
+      "korting_tekst": "-57% KORTING",
       "actieprijs": 1.49,
       "inhoud_waarde": 750,
       "inhoud_unit": "ml",
@@ -172,15 +172,6 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 550,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Basmatirijst",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.89,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null
     },
@@ -356,24 +347,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Vivera Spekjes",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.89,
-      "inhoud_waarde": 175,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Bakker van der Akker Boeren volkoren heel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "ERU Cheddar 45+ Sambal",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.99,
@@ -397,33 +370,6 @@
       "actieprijs": 1.39,
       "inhoud_waarde": 190,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dubbelfrisss Sinas & vanille ijs 1kcal",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dubbelfrisss Zure Mat & Groene Appel 1kcal",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wella Haarlak ultra sterk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "ml",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null
     },
