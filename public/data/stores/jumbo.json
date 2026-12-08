@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-07T18:38:05.930225+00:00",
+  "updated_at": "2026-12-08T17:45:17.852931+00:00",
   "deals": [
     {
       "productnaam": "Conimex Kruidenmix Krokant Knoflook & Gember 47g",
@@ -288,33 +288,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.9,
       "inhoud_waarde": 41,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Magnum Double Gold Caramel Billionaire 440 ml",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.75,
-      "inhoud_waarde": 440,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Magnum Pint White Chocolate & Cookie 440 ml",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.75,
-      "inhoud_waarde": 440,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": 550,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 8 dec",
       "categorie": null

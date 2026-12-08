@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-07T18:38:05.925735+00:00",
+  "updated_at": "2026-12-08T17:45:17.851031+00:00",
   "deals": [
     {
       "productnaam": "Witte Reus Toiletblok self active hygiene",
@@ -118,15 +118,6 @@
       "actieprijs": 4.99,
       "inhoud_waarde": 720,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Verstegen Molen Italiaanse kruiden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.7,
-      "inhoud_waarde": 25,
-      "inhoud_unit": "gram",
       "geldig_tekst": "wo. 2 dec. t/m di. 8 dec",
       "categorie": null
     }
