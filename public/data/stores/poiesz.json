@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-08T17:45:17.851620+00:00",
+  "updated_at": "2026-12-09T20:04:33.118261+00:00",
   "deals": [
     {
       "productnaam": "Glorix Extended Power Bleek Original",
@@ -64,6 +64,15 @@
       "actieprijs": 1.34,
       "inhoud_waarde": 185,
       "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 6 dec. t/m za. 12 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hellmann's creamy ranchsaus",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.64,
+      "inhoud_waarde": 245,
+      "inhoud_unit": "ml",
       "geldig_tekst": "zo. 6 dec. t/m za. 12 dec",
       "categorie": null
     }

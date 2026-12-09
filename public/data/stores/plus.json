@@ -2,717 +2,501 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-08T17:45:17.849914+00:00",
+  "updated_at": "2026-12-09T20:04:33.120884+00:00",
   "deals": [
     {
-      "productnaam": "NALYS Toiletpapier Soft Mega Pack",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 5.32,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
+      "productnaam": "Oasis Appel Cassis Framboos",
+      "korting_tekst": "-63% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1980,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Black & White Female Roll-on",
+      "productnaam": "Oasis Tropical",
+      "korting_tekst": "-63% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1980,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Schweppes Agrumes zero",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.64,
-      "inhoud_waarde": 50,
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1980,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Deo spray invisible black&white",
+      "productnaam": "Schweppes Mojito zero",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.64,
-      "inhoud_waarde": 150,
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1980,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Nivea Oogmake-Up Reinigingslotion",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.88,
-      "inhoud_waarde": 125,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Soft Cr�me",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.6,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray dry comfort",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.12,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Aftershave balsem sensitive",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 5.0,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea 3-In-1 Verzachtende Reinigingsdoekjes",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.64,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Douchegel cool kick",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray sport",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Soothing Micellair Water",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.4,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Douchegel sport",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray pearl&beauty",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo roller fresh natural",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray fresh active",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo roller dry impact",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray dry impact",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray invisible black&white",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo roller invisible black&white",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray fresh natural",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo roller fresh active",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo spray cool kick",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Deo roller dry comfort",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.32,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Protect & Care Douchegel",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.28,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Verzorgende Body Milk",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.4,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Express Body Lotion",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.4,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Douchegel sensitive",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.4,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Douchegel energy",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.32,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Voedende dagcreme SPF30",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 5.8,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Soft Creme",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.6,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Essentials Dagcr�me 24H Voedend Spf15",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 4.8,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Essentials Dagcr�me + 24H Hydra SPF15",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 4.8,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Essentials Dagelijkse reinigingsscub",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 4.64,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Gezichtscreme Sensitive",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 7.2,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea 3-in-1 Repair Handcreme",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.8,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Cr�me Blik",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 4.28,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Gevoelige huid Micellair Water",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.2,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Verzachtende Reinigingsmelk",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.2,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Verzachtende Tonic",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.2,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Doucheolie natural oil",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.2,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Cr�me Blik",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Sensitive Reinigingsdoekjes",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Douchecr�me cr�me care",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Cr�me Soft Douchecr�me",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Satin Sensation Female Roll-on",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.2,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Douchegel hawaii flower&oil",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.2,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nivea Cashmere Douchecr�me",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.2,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Unox Soep in zak rijkgevuld vega erwt",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 570,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Color Vive Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Color Vive Conditioner",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Dream Lengths Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Dream Lengths Conditioner",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Extraordinary Oil Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Hydra Hyaluronic Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Hydra Hyaluronic Conditioner",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Multivitamines 2in1 Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Collagen Lifter Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Collagen Lifter Conditioner",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Elvive Glycolic Gloss Shampoo",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elvive Glycolic Gloss Conditioner",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Blue Wonder Desinfectie reiniger doekjes",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Slagers kwaliteit Baconreepjes",
+      "productnaam": "Alpro Meal to Go Banana",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Alpro Meal to Go Caramel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Head&Shoulders Classic Clean 2in1",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.14,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Segafredo Espresso intermezzo bonen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 9.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Verkade Wit crisp chocoladereep",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.18,
+      "inhoud_waarde": 90,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Maaslander Jong plakken 50+",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.45,
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Remia Mosterdsaus Topdown",
+      "productnaam": "Lipton Ice tea green lemon",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 500,
+      "actieprijs": 1.7,
+      "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Remia Frietje bikkelsaus Topdown",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.3,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Luxe wokgroenten sugarsnaps",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.5,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Schenkjus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.1,
-      "inhoud_waarde": 175,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Salata Mosterd honing dressing",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Truffel mayonaise",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Friteslijn Knoflook",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.13,
-      "inhoud_waarde": 350,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Whisky Cocktail tafelsaus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.08,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Barbecue tafelsaus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.08,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "ANTA Eucalyptus menthol suikervrij",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 120,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Tea of Life Wake Up bio vlierbloesem majoraan",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Pinda tafelsaus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.13,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Korenlanders Roombotercake gesneden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.2,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 08-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ricola Original keelpastilles",
+      "productnaam": "Verkade Hazelnoot/melk chocoladereep",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.25,
-      "inhoud_waarde": 75,
+      "inhoud_waarde": 90,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Yogi Tea Bedtime",
+      "productnaam": "Punchy Everyday hydration blueberry",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Remia Smokey Fiesta",
+      "productnaam": "Lipton Ice tea sparkling zero",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.13,
+      "actieprijs": 1.85,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Pink grapefruit 0% suiker",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Punchy Hydration mexican lime",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Tilda Jasmijnrijst",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Campina Langlekker volle melk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 11.94,
+      "inhoud_waarde": 12000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hip Pop Cherries & berries",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Catisfactions kattensnoepjes - Kip",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 60,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hip Pop Living soda tropical peach",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zeepvrije Shampoo Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.0,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Santa Maria Soft Tortilla Organic Wheat Medium",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.75,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lurpak Smeerbaar ongezouten roomboter",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Appeltaart bakmix",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.8,
+      "inhoud_waarde": 440,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zeepvrije Was & Badgel Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.0,
       "inhoud_waarde": 300,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Yogi Tea Women's balance",
+      "productnaam": "Waterwipes Babydoekjes",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
+      "actieprijs": 2.1,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "t/m 08-12-2026",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Boerencake bakmix",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.78,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Tonic",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zink Billencr�me Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.5,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Waterwipes Babydoekjes 3x48 stuks",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.5,
+      "inhoud_waarde": 48,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Zandkoekjes bakmix",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Happy Earth Zachte Body Lotion Baby & Kids",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.0,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Catisfactions Rund",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 60,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "PLUS Andijvie fijngesneden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.45,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Paddenstoel cakejes bakmix",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.15,
+      "inhoud_waarde": 220,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Fit Mousse salted car 200g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Luscombe Elderflower bubbly",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Pannenkoekenmix compleet schudfles",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.15,
+      "inhoud_waarde": 210,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Fit Quark passion peach 205g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.9,
+      "inhoud_waarde": 205,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Fit Yoghurt granola vanille",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Pannenkoekenmix volkoren",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.9,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "GIJS Eiwitrijk IJS Yoghurt Bosbes",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "PLUS Salade Waldorf",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.65,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Ginger beer",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Fit Fit duo pudding karamel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.95,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Pannenkoekenmix meergranen schudfles",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.15,
+      "inhoud_waarde": 175,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "YAYA Kombucha mate",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Pannenkoekenmix bio meergranen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.95,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Fit Fit duo pudding choco",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.95,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Pannenkoekenmix proteine schudfles",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 175,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unicura Handzeep balance navul",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Broodmix wit brood",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.88,
+      "inhoud_waarde": 450,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Broodmix volkoren",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.15,
+      "inhoud_waarde": 450,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea green mango zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.85,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     }
   ]

@@ -2,15 +2,69 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-08T17:45:17.852141+00:00",
+  "updated_at": "2026-12-09T20:04:33.119270+00:00",
   "deals": [
+    {
+      "productnaam": "Calve Whisky cocktailsaus",
+      "korting_tekst": "-64% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
     {
       "productnaam": "Omo Vloeibaar wasmiddel kleur 20 wasbeurten",
       "korting_tekst": "-64% KORTING",
       "actieprijs": 2.49,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Optimel Drinkyoghurt aardbei banaan proteine",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Biologische kruidenthee brandnetel",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Biologische kruidenthee venkel",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Kruidenthee goede nachtrust 20 zakjes",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 41,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Biologische kruidenthee kamille",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -19,97 +73,223 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 798,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Knorr Cup-a-soup asperge 3 st.",
+      "productnaam": "Zonnatura Kruidenthee goedemorgen 20 zakjes",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.79,
-      "inhoud_waarde": 45,
+      "actieprijs": 0.99,
+      "inhoud_waarde": 33,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "WC-Eend Wc gel Lavendel",
+      "productnaam": "Daily Chef Spaghetti",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Oatly Haverdrank matcha",
+      "productnaam": "Zonnatura Kruidenthee natuurlijke stoelgang 20 zakjes",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 37,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Knorr Cup-a-soup mosterd 3 st.",
+      "productnaam": "Milka Oreo sandwich",
       "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.79,
-      "inhoud_waarde": 60,
+      "actieprijs": 0.89,
+      "inhoud_waarde": 92,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "WC-Eend Wc gel ocean",
+      "productnaam": "Lipton Green tea strawberry",
       "korting_tekst": "-58% KORTING",
       "actieprijs": 1.49,
-      "inhoud_waarde": 750,
+      "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "WC-Eend Toiletreiniger extra parfum pine fresh",
+      "productnaam": "Lipton Ice tea green zero",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Milka Sandwich LU",
       "korting_tekst": "-57% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 87,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Knorr Cup-a-soup champignon creme 3 st.",
-      "korting_tekst": "-56% KORTING",
+      "productnaam": "Hak Mais",
+      "korting_tekst": "-57% KORTING",
       "actieprijs": 0.79,
-      "inhoud_waarde": 51,
+      "inhoud_waarde": 380,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Quaker Havermout naturel",
-      "korting_tekst": "-55% KORTING",
+      "productnaam": "Taksi Safari fruit geen suiker toegevoegd",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Drakenfruit geen suiker toegevoegd",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ben & Jerry's Chocolate fudge brownie",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ben & Jerry's Non dairy cookie dough",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ben & Jerry's Strawberry cheesecake",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Kroon van Holland Extra belegen kaas 48+ stuk",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 3.49,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lipton Ice tea zero sparkling",
+      "korting_tekst": "-56% KORTING",
       "actieprijs": 1.49,
-      "inhoud_waarde": 324,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Quaker Havermout kaneel",
-      "korting_tekst": "-55% KORTING",
+      "productnaam": "Lipton Ice tea peach",
+      "korting_tekst": "-56% KORTING",
       "actieprijs": 1.49,
-      "inhoud_waarde": 30,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Clipper Tea variatie box 20 stuks",
+      "productnaam": "Ben & Jerry's Cookie dough",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Exotisch fruit",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Milka Chocoladereep swing-biscuit",
       "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 38,
+      "actieprijs": 0.89,
+      "inhoud_waarde": 100,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Calve Knoflooksaus",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Milka Melkcreme",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Kleenex Tissues balsam box",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 64,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Sinaasappel",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Becel Margarine romig",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 225,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -118,7 +298,7 @@
       "actieprijs": 3.49,
       "inhoud_waarde": 465,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -127,7 +307,7 @@
       "actieprijs": 3.49,
       "inhoud_waarde": 465,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -136,7 +316,7 @@
       "actieprijs": 3.49,
       "inhoud_waarde": 465,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -145,7 +325,25 @@
       "actieprijs": 3.49,
       "inhoud_waarde": 465,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Mora Frikandellen 5 stuks",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Mix voor poffertjes",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -154,25 +352,34 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 798,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Pepsi Zero cherry",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "productnaam": "Bolletje Groentecrackers spinazie 4x4 st",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 1.39,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Gouda's Glorie red hot samurai saus",
+      "productnaam": "Koopmans Mix voor oma's pannenkoek kaneel",
       "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 550,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Milka Chocoladereep biscoff",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 90,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -181,34 +388,16 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Clipper Kruidenthee arabian nights 20 zk.",
+      "productnaam": "Kroon van Holland Belegen kaas 48+ stuk",
       "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 40,
+      "actieprijs": 3.49,
+      "inhoud_waarde": 400,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Zwarte thee forest fruit 20 zk.",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Kruidenthee orange-turmeric kop 20 zakjes",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -217,133 +406,70 @@
       "actieprijs": 3.49,
       "inhoud_waarde": 465,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Pepsi Cola zero lemon",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1500,
+      "productnaam": "Bits & Bites Olijven knoflook groen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 130,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ajax Allesreiniger rode bloemen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 650,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "De Cecco Spaghettini",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 500,
+      "productnaam": "Becel Original",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 225,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "De Cecco Spaghetti",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 500,
+      "productnaam": "Conimex Cassave pittig",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 75,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Dubbelfrisss Appel-perzik",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Bolletje Groentecrackers spinazie 4x4 st",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Classic chai 20 zakjes",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 44,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Kruidenthee nighty night",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Vruchtenthee organic Ginger&Lemon kop 20 zakjes",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 45,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Biologische Thee Earl grey 20 zakjes",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 41,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Kruidenthee spicy chai 20 zk.",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Kruidenthee chamomile peach bio 20 zk.",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
+      "productnaam": "Knorr Maaltijdmix kebab",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
       "inhoud_waarde": 30,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Clipper Green tea lemon",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Snore & peace",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Clipper Rooibos orange 20 zakjes",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 40,
+      "productnaam": "ERU Prestige",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "ERU Cheddar 45+",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -352,16 +478,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "De Cecco Gnocchi di patate",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -370,7 +487,16 @@
       "actieprijs": 1.39,
       "inhoud_waarde": 190,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Kroon van Holland Jong belegen komijn 48+ stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.49,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     },
     {
@@ -379,7 +505,7 @@
       "actieprijs": 3.49,
       "inhoud_waarde": 465,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 8 dec",
+      "geldig_tekst": "t/m di. 15 dec",
       "categorie": null
     }
   ]

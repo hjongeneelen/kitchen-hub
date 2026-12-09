@@ -1,27 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:45:17.853908+00:00",
+  "generated_at": "2026-12-09T20:04:33.124463+00:00",
   "stores": [
-    {
-      "slug": "dekamarkt",
-      "name": "Dekamarkt",
-      "mode": "scan",
-      "deal_count": 2,
-      "updated_at": "2026-12-08T17:45:17.834907+00:00"
-    },
-    {
-      "slug": "albert-heijn",
-      "name": "Albert Heijn",
-      "mode": "scan",
-      "deal_count": 19,
-      "updated_at": "2026-12-08T17:45:17.835758+00:00"
-    },
-    {
-      "slug": "plus",
-      "name": "Plus",
-      "mode": "scan",
-      "deal_count": 79,
-      "updated_at": "2026-12-08T17:45:17.849914+00:00"
-    },
     {
       "slug": "hoogvliet",
       "name": "Hoogvliet",
@@ -30,32 +9,53 @@
       "updated_at": "2026-12-08T17:45:17.851031+00:00"
     },
     {
+      "slug": "albert-heijn",
+      "name": "Albert Heijn",
+      "mode": "scan",
+      "deal_count": 30,
+      "updated_at": "2026-12-09T20:04:33.116486+00:00"
+    },
+    {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
-      "deal_count": 7,
-      "updated_at": "2026-12-08T17:45:17.851620+00:00"
+      "deal_count": 8,
+      "updated_at": "2026-12-09T20:04:33.118261+00:00"
     },
     {
       "slug": "dirk",
       "name": "Dirk",
       "mode": "scan",
-      "deal_count": 42,
-      "updated_at": "2026-12-08T17:45:17.852141+00:00"
+      "deal_count": 56,
+      "updated_at": "2026-12-09T20:04:33.119270+00:00"
+    },
+    {
+      "slug": "plus",
+      "name": "Plus",
+      "mode": "scan",
+      "deal_count": 55,
+      "updated_at": "2026-12-09T20:04:33.120884+00:00"
+    },
+    {
+      "slug": "dekamarkt",
+      "name": "Dekamarkt",
+      "mode": "scan",
+      "deal_count": 9,
+      "updated_at": "2026-12-09T20:04:33.122422+00:00"
     },
     {
       "slug": "jumbo",
       "name": "Jumbo",
       "mode": "scan",
-      "deal_count": 32,
-      "updated_at": "2026-12-08T17:45:17.852931+00:00"
+      "deal_count": 25,
+      "updated_at": "2026-12-09T20:04:33.123123+00:00"
     },
     {
       "slug": "aldi",
       "name": "Aldi",
       "mode": "scan",
       "deal_count": 6,
-      "updated_at": "2026-12-08T17:45:17.853640+00:00"
+      "updated_at": "2026-12-09T20:04:33.124116+00:00"
     }
   ]
 }

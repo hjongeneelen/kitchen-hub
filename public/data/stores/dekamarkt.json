@@ -2,15 +2,33 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-12-08T17:45:17.834907+00:00",
+  "updated_at": "2026-12-09T20:04:33.122422+00:00",
   "deals": [
     {
-      "productnaam": "Ola Viennetta vanille",
-      "korting_tekst": "-76% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 650,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "vanaf vr. 11 dec. t/m zo. 13 dec",
+      "productnaam": "Gouda's Glorie Volle pond",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Gouda's Glorie Zonne pond",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Gouda's Glorie Halvarine",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
       "categorie": null
     },
     {
@@ -19,6 +37,51 @@
       "actieprijs": 1.83,
       "inhoud_waarde": 102,
       "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 14 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Nescafe Oploskoffie cappuccino 10 koppen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.83,
+      "inhoud_waarde": 125,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 14 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "7UP Free",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.3,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m ma. 14 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Sisi No bubbles mango 0%",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m ma. 14 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Beemster Jong belegen kaas 48+ plakken",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.45,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 14 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Pepsi Cola zero lemon",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.38,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
       "geldig_tekst": "t/m ma. 14 dec",
       "categorie": null
     }
