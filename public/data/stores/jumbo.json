@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-09T20:04:33.123123+00:00",
+  "updated_at": "2026-12-10T22:01:55.383980+00:00",
   "deals": [
     {
       "productnaam": "Conimex Kruidenmix Krokant Knoflook & Gember 47g",
@@ -117,114 +117,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.9,
       "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Jumbo Jong Belegen Geitenkaas 50+ 190 g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 190,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Big Sensation Kaas 1 stuk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Big Sensation Spinazie-Kaas 1 stuk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Melitta CafeBar Selection Espresso Intense Filterkoffie 250 g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Big Sensation Salami 1 stuk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Big Sensation BBQ Chicken 1 Stuk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Melitta CafeBar Selection Crema Intense Filterkoffie 250g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Airfryer Snack Salami 1 stuk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Heinz Pastasaus Zongerijpte Cherrytomaten & Basilicum 490g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.9,
-      "inhoud_waarde": 490,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Aifryer Snack Mozzarella 1 stuk",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Heinz Pastasaus Tomaat, Grana Padano & Mascarpone 350g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": 350,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Heinz Pastasaus Tomaat, Zwarte & Geroosterde Knoflook 350g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": 350,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m zo. 13 dec",
       "categorie": null

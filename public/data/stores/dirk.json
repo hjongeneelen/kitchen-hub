@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-09T20:04:33.119270+00:00",
+  "updated_at": "2026-12-10T22:01:55.379806+00:00",
   "deals": [
     {
       "productnaam": "Calve Whisky cocktailsaus",
@@ -369,6 +369,24 @@
       "korting_tekst": "-53% KORTING",
       "actieprijs": 0.89,
       "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Indomie Noodles shrimp 5 stuks",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Indomie Noodles chicken 5 stuks",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 350,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m di. 15 dec",
       "categorie": null

@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-09T20:04:33.120884+00:00",
+  "updated_at": "2026-12-10T22:01:55.380992+00:00",
   "deals": [
     {
       "productnaam": "Oasis Appel Cassis Framboos",
@@ -37,6 +37,447 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 1980,
       "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peterselie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 5,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Selderie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 6,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Salieblad",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 14,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Munt",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 9,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Chilipoeder",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Provencaalse kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 12,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Rozemarijn",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 23,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Italiaanse kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 11,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kerrie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Orientaalse mix zonder zout",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 32,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kerrie pikant",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kurkuma gemalen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 37,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Gember",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 26,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Zeezout molen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 70,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Vleeskruiden zonder zout",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 44,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Mexicaanse mix zonder zout",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Gerookte paprika",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Karwijzaad",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 38,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Mosterdzaad heel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 48,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Cayenne",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 32,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kruidnagel heel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 26,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Garam Massala",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 30,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kipkruiden zonder zout",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 43,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo 5-Chinese kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Italiaanse mix zonder zout",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 30,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Gehaktkruiden zonder zout",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 37,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peper wit gemalen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peper wit heel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 48,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Paprika mild",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Paprika pikant",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 37,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Uienpoeder",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 50,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Dille",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 12,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Oregano",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 10,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peper 4-seizoenen molen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 24,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Koriander gemalen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 32,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peper zwart molen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Gehaktkruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 130,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kip kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 135,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Patatkruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Speklapjes kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 125,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Vis kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 120,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Komijn gemalen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 37,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Komijnzaad",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Bieslook",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 11,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peterselie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 17,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Italiaanse kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 32,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Shoarmakruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 106,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Karbonade kruiden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 120,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Kardemom gemalen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
       "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
@@ -248,15 +689,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Koopmans Boerencake bakmix",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.78,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Royal Club Tonic",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.25,
@@ -325,177 +757,6 @@
       "actieprijs": 2.15,
       "inhoud_waarde": 220,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "XXL Fit Mousse salted car 200g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Luscombe Elderflower bubbly",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 320,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Pannenkoekenmix compleet schudfles",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.15,
-      "inhoud_waarde": 210,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "XXL Fit Quark passion peach 205g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.9,
-      "inhoud_waarde": 205,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "XXL Fit Yoghurt granola vanille",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Pannenkoekenmix volkoren",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.9,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "GIJS Eiwitrijk IJS Yoghurt Bosbes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 330,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Salade Waldorf",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Ginger beer",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "XXL Fit Fit duo pudding karamel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Pannenkoekenmix meergranen schudfles",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.15,
-      "inhoud_waarde": 175,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "YAYA Kombucha mate",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 330,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Pannenkoekenmix bio meergranen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "XXL Fit Fit duo pudding choco",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Pannenkoekenmix proteine schudfles",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.5,
-      "inhoud_waarde": 175,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Unicura Handzeep balance navul",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.5,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Broodmix wit brood",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.88,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Broodmix volkoren",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.15,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lipton Ice tea green mango zero",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.85,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
       "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     }

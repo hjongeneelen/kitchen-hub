@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-09T20:04:33.124463+00:00",
+  "generated_at": "2026-12-10T22:01:55.385305+00:00",
   "stores": [
-    {
-      "slug": "hoogvliet",
-      "name": "Hoogvliet",
-      "mode": "scan",
-      "deal_count": 13,
-      "updated_at": "2026-12-08T17:45:17.851031+00:00"
-    },
     {
       "slug": "albert-heijn",
       "name": "Albert Heijn",
       "mode": "scan",
-      "deal_count": 30,
-      "updated_at": "2026-12-09T20:04:33.116486+00:00"
+      "deal_count": 25,
+      "updated_at": "2026-12-10T22:01:55.377916+00:00"
     },
     {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
       "deal_count": 8,
-      "updated_at": "2026-12-09T20:04:33.118261+00:00"
+      "updated_at": "2026-12-10T22:01:55.379032+00:00"
     },
     {
       "slug": "dirk",
       "name": "Dirk",
       "mode": "scan",
-      "deal_count": 56,
-      "updated_at": "2026-12-09T20:04:33.119270+00:00"
+      "deal_count": 58,
+      "updated_at": "2026-12-10T22:01:55.379806+00:00"
     },
     {
       "slug": "plus",
       "name": "Plus",
       "mode": "scan",
-      "deal_count": 55,
-      "updated_at": "2026-12-09T20:04:33.120884+00:00"
+      "deal_count": 84,
+      "updated_at": "2026-12-10T22:01:55.380992+00:00"
     },
     {
       "slug": "dekamarkt",
       "name": "Dekamarkt",
       "mode": "scan",
-      "deal_count": 9,
-      "updated_at": "2026-12-09T20:04:33.122422+00:00"
+      "deal_count": 5,
+      "updated_at": "2026-12-10T22:01:55.382715+00:00"
+    },
+    {
+      "slug": "hoogvliet",
+      "name": "Hoogvliet",
+      "mode": "scan",
+      "deal_count": 1,
+      "updated_at": "2026-12-10T22:01:55.383346+00:00"
     },
     {
       "slug": "jumbo",
       "name": "Jumbo",
       "mode": "scan",
-      "deal_count": 25,
-      "updated_at": "2026-12-09T20:04:33.123123+00:00"
+      "deal_count": 13,
+      "updated_at": "2026-12-10T22:01:55.383980+00:00"
     },
     {
       "slug": "aldi",
       "name": "Aldi",
       "mode": "scan",
       "deal_count": 6,
-      "updated_at": "2026-12-09T20:04:33.124116+00:00"
+      "updated_at": "2026-12-10T22:01:55.384969+00:00"
     }
   ]
 }

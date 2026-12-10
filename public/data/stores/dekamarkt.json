@@ -2,7 +2,7 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-12-09T20:04:33.122422+00:00",
+  "updated_at": "2026-12-10T22:01:55.382715+00:00",
   "deals": [
     {
       "productnaam": "Gouda's Glorie Volle pond",
@@ -46,42 +46,6 @@
       "actieprijs": 1.83,
       "inhoud_waarde": 125,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 14 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "7UP Free",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.3,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m ma. 14 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sisi No bubbles mango 0%",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.33,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m ma. 14 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Beemster Jong belegen kaas 48+ plakken",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 14 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Pepsi Cola zero lemon",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.38,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
       "geldig_tekst": "t/m ma. 14 dec",
       "categorie": null
     }
