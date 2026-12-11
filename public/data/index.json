@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-10T22:01:55.385305+00:00",
+  "generated_at": "2026-12-11T22:57:32.233205+00:00",
   "stores": [
     {
       "slug": "albert-heijn",
       "name": "Albert Heijn",
       "mode": "scan",
       "deal_count": 25,
-      "updated_at": "2026-12-10T22:01:55.377916+00:00"
+      "updated_at": "2026-12-11T22:57:32.224091+00:00"
     },
     {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
       "deal_count": 8,
-      "updated_at": "2026-12-10T22:01:55.379032+00:00"
+      "updated_at": "2026-12-11T22:57:32.225187+00:00"
     },
     {
       "slug": "dirk",
       "name": "Dirk",
       "mode": "scan",
       "deal_count": 58,
-      "updated_at": "2026-12-10T22:01:55.379806+00:00"
+      "updated_at": "2026-12-11T22:57:32.225918+00:00"
     },
     {
       "slug": "plus",
       "name": "Plus",
       "mode": "scan",
       "deal_count": 84,
-      "updated_at": "2026-12-10T22:01:55.380992+00:00"
+      "updated_at": "2026-12-11T22:57:32.227202+00:00"
     },
     {
       "slug": "dekamarkt",
       "name": "Dekamarkt",
       "mode": "scan",
       "deal_count": 5,
-      "updated_at": "2026-12-10T22:01:55.382715+00:00"
+      "updated_at": "2026-12-11T22:57:32.228683+00:00"
     },
     {
       "slug": "hoogvliet",
       "name": "Hoogvliet",
       "mode": "scan",
       "deal_count": 1,
-      "updated_at": "2026-12-10T22:01:55.383346+00:00"
+      "updated_at": "2026-12-11T22:57:32.229367+00:00"
     },
     {
       "slug": "jumbo",
       "name": "Jumbo",
       "mode": "scan",
       "deal_count": 13,
-      "updated_at": "2026-12-10T22:01:55.383980+00:00"
+      "updated_at": "2026-12-11T22:57:32.232112+00:00"
     },
     {
       "slug": "aldi",
       "name": "Aldi",
       "mode": "scan",
       "deal_count": 6,
-      "updated_at": "2026-12-10T22:01:55.384969+00:00"
+      "updated_at": "2026-12-11T22:57:32.232864+00:00"
     }
   ]
 }
