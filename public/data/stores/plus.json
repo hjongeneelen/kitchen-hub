@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-11T22:57:32.227202+00:00",
+  "updated_at": "2026-12-13T20:59:04.799712+00:00",
   "deals": [
     {
       "productnaam": "Oasis Appel Cassis Framboos",
@@ -657,105 +657,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.5,
       "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Appeltaart bakmix",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.8,
-      "inhoud_waarde": 440,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Happy Earth Zeepvrije Was & Badgel Baby & Kids",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.0,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Waterwipes Babydoekjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.1,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Tonic",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Happy Earth Zink Billencr�me Baby & Kids",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.5,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Waterwipes Babydoekjes 3x48 stuks",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.5,
-      "inhoud_waarde": 48,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Zandkoekjes bakmix",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Happy Earth Zachte Body Lotion Baby & Kids",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.0,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Catisfactions Rund",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 60,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Andijvie fijngesneden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Paddenstoel cakejes bakmix",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.15,
-      "inhoud_waarde": 220,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m 15-12-2026",
       "categorie": null

@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-11T22:57:32.232112+00:00",
+  "updated_at": "2026-12-13T20:59:04.802483+00:00",
   "deals": [
     {
       "productnaam": "Conimex Kruidenmix Krokant Knoflook & Gember 47g",
@@ -101,24 +101,6 @@
       "inhoud_waarde": 24,
       "inhoud_unit": "stuks",
       "geldig_tekst": "t/m di. 29 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": 550,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Jumbo Sushi Zalmblokjes 150 g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.9,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
       "categorie": null
     }
   ]

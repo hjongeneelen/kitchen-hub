@@ -2,14 +2,176 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-11T22:57:32.229367+00:00",
+  "updated_at": "2026-12-13T20:59:04.796189+00:00",
   "deals": [
+    {
+      "productnaam": "Page Compleet schoon toiletpapier",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 6,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Omo Wasmiddel kleur",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Biotex Handwas",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
     {
       "productnaam": "Muller Mullermilk protein banaan",
       "korting_tekst": "-56% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": 400,
       "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Muller Mullermilk protein chocolade",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Fristi Rood Fruit geen suiker toegevoegd",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Omo Wasmiddel waspoeder color",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 798,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Biotex Handwas",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 720,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Biotex Voorwas",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 720,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Fristi Rood Fruit",
+      "korting_tekst": "-51% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura 100% brandnetel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Ideaal gewicht",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.35,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Theinevrije",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.35,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura 100% zoethout thee",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zandvliet Kip grillworst",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.79,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura 100% venkel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Goede morgen thee",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.28,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Knorr Good potatoes ui & croutons",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.15,
+      "inhoud_waarde": 48,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura 100% kamille thee",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
       "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
       "categorie": null
     }
