@@ -2,26 +2,8 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-13T20:59:04.802483+00:00",
+  "updated_at": "2026-12-15T00:45:20.012871+00:00",
   "deals": [
-    {
-      "productnaam": "Conimex Kruidenmix Krokant Knoflook & Gember 47g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.59,
-      "inhoud_waarde": 47,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Conimex Woksaus Sweet Chili & Knoflook 100g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.79,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
     {
       "productnaam": "SPA Active Electrolyte Lemon Lime Grapefruit 50 cl",
       "korting_tekst": "-50% KORTING",
@@ -59,19 +41,37 @@
       "categorie": null
     },
     {
-      "productnaam": "Muller Protein Chocolade 400ml",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.14,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Paturain Rambol met Walnoten en Amandelen 150 g",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.49,
       "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Choco Crush Assorted flavoured filled shapes 120g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.74,
+      "inhoud_waarde": 120,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Choco Crush Pistachio-flavoured filled shapes117g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.74,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Choco Crush Mango-flavoured filled shapes 112g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.74,
+      "inhoud_waarde": 112,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m zo. 13 dec",
       "categorie": null
@@ -86,11 +86,65 @@
       "categorie": null
     },
     {
+      "productnaam": "Claro Bio chocoladereep Colombia intens puur 100% 80 gram",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 80,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Hands Off Bites Peanut 185 g",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.99,
       "inhoud_waarde": 185,
       "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hands Off Veggilaine's Rocky Road 115g Zak",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.19,
+      "inhoud_waarde": 115,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hands Off Granola Bites 115g zak",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.19,
+      "inhoud_waarde": 115,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Haagen-Dazs Macadamia Nut Brittle 460ml",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.49,
+      "inhoud_waarde": 460,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Haagen-Dazs Belgian Chocolate 460ml",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.49,
+      "inhoud_waarde": 460,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Haagen-Dazs Salted Caramel 460 ml",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.49,
+      "inhoud_waarde": 460,
+      "inhoud_unit": "ml",
       "geldig_tekst": "t/m zo. 13 dec",
       "categorie": null
     },
@@ -101,6 +155,114 @@
       "inhoud_waarde": 24,
       "inhoud_unit": "stuks",
       "geldig_tekst": "t/m di. 29 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.65,
+      "inhoud_waarde": 550,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Jumbo Sushi Zalmblokjes 150 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.9,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Koopmans Kruidnoten bakmix voor Sinterklaas 320g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Jumbo Jong Belegen Geitenkaas 50+ 190 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 190,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Wagner Big Sensation Kaas 1 stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.25,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Wagner Big Sensation Spinazie-Kaas 1 stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.25,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Wagner Big Sensation Salami 1 stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.25,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Wagner Big Sensation BBQ Chicken 1 Stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.25,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Wagner Airfryer Snack Salami 1 stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.45,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Wagner Aifryer Snack Mozzarella 1 stuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.45,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hak Doperwtjes met Worteltjes 195 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 195,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hak Doperwtjes 195 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 195,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 13 dec",
       "categorie": null
     }
   ]

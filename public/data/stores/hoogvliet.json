@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-13T20:59:04.796189+00:00",
+  "updated_at": "2026-12-15T00:45:20.007865+00:00",
   "deals": [
     {
       "productnaam": "Page Compleet schoon toiletpapier",
@@ -10,42 +10,6 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 6,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Omo Wasmiddel kleur",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Biotex Handwas",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Muller Mullermilk protein banaan",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Muller Mullermilk protein chocolade",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
       "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
       "categorie": null
     },
@@ -59,28 +23,19 @@
       "categorie": null
     },
     {
+      "productnaam": "Peijnenburg Naturel",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Omo Wasmiddel waspoeder color",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 2.99,
       "inhoud_waarde": 798,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Biotex Handwas",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 720,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Biotex Voorwas",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 720,
       "inhoud_unit": "gram",
       "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
       "categorie": null
@@ -113,6 +68,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Zandvliet Grillworst kaas",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.13,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Zonnatura Theinevrije",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.35,
@@ -140,15 +104,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Zonnatura 100% venkel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.34,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Zonnatura Goede morgen thee",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.28,
@@ -158,19 +113,91 @@
       "categorie": null
     },
     {
-      "productnaam": "Knorr Good potatoes ui & croutons",
+      "productnaam": "Zonnatura 100% kamille thee",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.15,
-      "inhoud_waarde": 48,
+      "actieprijs": 1.33,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura 100% rooibos",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.32,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Iglo Fish & Fun visburgers",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.5,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Zonnatura Groene thee & ginseng",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.35,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Iglo Viskraam lekkerbekjes",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.35,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Campina High protein greek style 1,5%",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.03,
+      "inhoud_waarde": 450,
       "inhoud_unit": "gram",
       "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
       "categorie": null
     },
     {
-      "productnaam": "Zonnatura 100% kamille thee",
+      "productnaam": "Bertolli Balsamico azijn modena",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.33,
-      "inhoud_waarde": 20,
+      "actieprijs": 2.0,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Iglo Viskraam lekkerbekjes familieverpakking",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.45,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Iglo Fish & Fun visschnitzels familieverpakking",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.95,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Iglo Fish & Fun Crispino's familieverpakking",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.69,
+      "inhoud_waarde": 4,
       "inhoud_unit": "stuks",
       "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
       "categorie": null

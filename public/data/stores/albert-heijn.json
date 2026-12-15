@@ -2,186 +2,150 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-13T20:59:04.794984+00:00",
+  "updated_at": "2026-12-15T00:45:20.013878+00:00",
   "deals": [
     {
-      "productnaam": "Hertog Soft creations chocolade",
-      "korting_tekst": "-75% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Soft creations aardbei",
-      "korting_tekst": "-75% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon drie chocolades",
-      "korting_tekst": "-75% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 830,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon tiramisu",
-      "korting_tekst": "-75% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 830,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon vegan vanille",
-      "korting_tekst": "-74% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 830,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon yoghurt bosvruchten",
-      "korting_tekst": "-74% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 830,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon aardbei-meringue vanille",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 830,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon pecan-karamel vanille",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 830,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijssalon vanille",
-      "korting_tekst": "-70% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 900,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Slagroomijs",
-      "korting_tekst": "-70% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 900,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Honig Basis voor groentesoep",
+      "productnaam": "Bolsius True scents geurtheelichten oud wood",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.83,
-      "inhoud_waarde": 50,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
+      "actieprijs": 1.75,
+      "inhoud_waarde": 18,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     },
     {
-      "productnaam": "Honig Basis voor kippensoep",
+      "productnaam": "Fever-Tree Blood orange ginger beer",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.83,
-      "inhoud_waarde": 53,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Go-Tan Sojasaus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
+      "actieprijs": 1.75,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
+      "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     },
     {
-      "productnaam": "Honig Basis voor spaghettisaus bolognese",
+      "productnaam": "Cafe Royal Lungo classico capsules",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 41,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
+      "actieprijs": 3.65,
+      "inhoud_waarde": 18,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     },
     {
-      "productnaam": "Yum Yum Curry flavour instant noodles",
+      "productnaam": "Mini Melts Ice cream balls cotton candy",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.33,
-      "inhoud_waarde": 60,
+      "actieprijs": 1.1,
+      "inhoud_waarde": 70,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
+      "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     },
     {
-      "productnaam": "Croma Bakken en braden voordeelpak",
+      "productnaam": "Starbucks Caffe latte no added sugar ijskoffie",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.0,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Honig Basis voor lasagnesaus tradizionale",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 125,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Blue Band Voor koken, bakken en braden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Honig Basis voor chili con carne",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 42,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 13 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Something & Nothing Pineapple pink grapefruit",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.9,
-      "inhoud_waarde": 330,
+      "inhoud_waarde": 750,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 13 dec",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Samyang Buldak spicy ramen cheese",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 70,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bolsius Navulling clean light gardenia fig",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.75,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Perfect fit Sterile 1+ rijk aan rund",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.0,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bolsius Navulling clean light bergamot",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.63,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks Frappuccino caramel flavour ijskoffie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.1,
+      "inhoud_waarde": 700,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bolsius Navulling clean light vanille tonkaboon",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.75,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks Frappuccino mocha delight flavour",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.1,
+      "inhoud_waarde": 700,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Knorr Mix witte saus",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.7,
+      "inhoud_waarde": 22,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Varta Longlife power AA alkaline batterijen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.85,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Varta Longlife power AAA alkaline batterijen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.85,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 20 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Oreo Mini bites",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 105,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     }
   ]
