@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-15T00:45:20.010346+00:00",
+  "updated_at": "2026-12-16T01:57:59.258381+00:00",
   "deals": [
     {
       "productnaam": "Oasis Appel Cassis Framboos",
@@ -55,6 +55,15 @@
       "actieprijs": 1.99,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
+      "geldig_tekst": "t/m 15-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Segafredo Espresso intermezzo bonen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 9.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "gram",
       "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     },
@@ -239,15 +248,6 @@
       "categorie": null
     },
     {
-      "productnaam": "XXL Fit Quark passion peach 205g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.9,
-      "inhoud_waarde": 205,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "XXL Fit Yoghurt granola vanille",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.0,
@@ -293,15 +293,6 @@
       "categorie": null
     },
     {
-      "productnaam": "XXL Fit Fit duo pudding karamel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Koopmans Pannenkoekenmix meergranen schudfles",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.15,
@@ -324,15 +315,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.95,
       "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "XXL Fit Fit duo pudding choco",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 200,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
@@ -451,60 +433,6 @@
       "actieprijs": 1.25,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Salade van het huis",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.5,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Bakmix Oud Hollandse Cake & Koek",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.4,
-      "inhoud_waarde": 490,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Tilda Wholegrain Basmati Rice Classics",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.13,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Faja Lobi Sandhia's Roti Mini",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.6,
-      "inhoud_waarde": 280,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Frisia Mini twister mallows",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m 15-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Koopmans Kwarkcake appelkaneel bakmix",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m 15-12-2026",
       "categorie": null
     }

@@ -2,7 +2,7 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-15T00:45:20.013878+00:00",
+  "updated_at": "2026-12-16T01:57:59.273074+00:00",
   "deals": [
     {
       "productnaam": "Bolsius True scents geurtheelichten oud wood",
@@ -118,33 +118,6 @@
       "actieprijs": 0.7,
       "inhoud_waarde": 22,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Varta Longlife power AA alkaline batterijen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.85,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Varta Longlife power AAA alkaline batterijen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.85,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oreo Mini bites",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 105,
-      "inhoud_unit": "ml",
       "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     }

@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-15T00:45:20.007865+00:00",
+  "updated_at": "2026-12-16T01:57:59.248377+00:00",
   "deals": [
     {
       "productnaam": "Page Compleet schoon toiletpapier",
@@ -172,33 +172,6 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Iglo Viskraam lekkerbekjes familieverpakking",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.45,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Iglo Fish & Fun visschnitzels familieverpakking",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.95,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Iglo Fish & Fun Crispino's familieverpakking",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.69,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
       "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
       "categorie": null
     }
