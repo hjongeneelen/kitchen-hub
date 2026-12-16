@@ -2,177 +2,114 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-16T01:57:59.248377+00:00",
+  "updated_at": "2026-12-16T16:46:21.196664+00:00",
   "deals": [
     {
-      "productnaam": "Page Compleet schoon toiletpapier",
+      "productnaam": "WC-Eend Toiletblok clean marine",
       "korting_tekst": "-67% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 6,
+      "actieprijs": 1.26,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "WC-Eend Toiletblok clean pine",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 1.26,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Nalys Limited edition vochtvangers",
+      "korting_tekst": "-61% KORTING",
+      "actieprijs": 6.99,
+      "inhoud_waarde": 12,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
       "categorie": null
     },
     {
-      "productnaam": "Fristi Rood Fruit geen suiker toegevoegd",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Peijnenburg Naturel",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 4,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Omo Wasmiddel waspoeder color",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 798,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Fristi Rood Fruit",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura 100% brandnetel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.33,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura Ideaal gewicht",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zandvliet Grillworst kaas",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.13,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura Theinevrije",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura 100% zoethout thee",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.34,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zandvliet Kip grillworst",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.79,
+      "productnaam": "Parrano Stuk Robusto",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.69,
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
       "categorie": null
     },
     {
-      "productnaam": "Zonnatura Goede morgen thee",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.28,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura 100% kamille thee",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.33,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura 100% rooibos",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.32,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Iglo Fish & Fun visburgers",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 2,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Zonnatura Groene thee & ginseng",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Iglo Viskraam lekkerbekjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.35,
-      "inhoud_waarde": 2,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Campina High protein greek style 1,5%",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.03,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Bertolli Balsamico azijn modena",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 250,
+      "productnaam": "Calve Saus squeeze knoflook",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 430,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 9 dec. t/m di. 15 dec",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Calve Hamburgersaus Knijpfles",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 430,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hellmann's Mayonaise",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 600,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Dr. Oetker Paula vanillevla met chocoladevlekken",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lurpak Gezouten roomboter",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "De Ruijter Royale hagel",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 390,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hertog Vanille roomijs",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.3,
+      "inhoud_waarde": 900,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hertog Pistache",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.93,
+      "inhoud_waarde": 825,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
       "categorie": null
     }
   ]

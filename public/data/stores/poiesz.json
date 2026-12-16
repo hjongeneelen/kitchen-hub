@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-16T01:57:59.247682+00:00",
+  "updated_at": "2026-12-16T16:46:21.195713+00:00",
   "deals": [
     {
       "productnaam": "Heinz Tomatenblokjes Biologisch",
@@ -234,6 +234,24 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.5,
       "inhoud_waarde": 64,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Kleenex Collection tissues",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.04,
+      "inhoud_waarde": 48,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Kleenex Allergy Comfort Tissue",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.46,
+      "inhoud_waarde": 56,
       "inhoud_unit": "stuks",
       "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
       "categorie": null
