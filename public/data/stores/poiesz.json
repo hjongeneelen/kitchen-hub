@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-16T16:46:21.195713+00:00",
+  "updated_at": "2026-12-17T12:30:03.348963+00:00",
   "deals": [
     {
       "productnaam": "Heinz Tomatenblokjes Biologisch",
@@ -124,7 +124,7 @@
     {
       "productnaam": "Ajax Limoen Allesreiniger",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.5,
+      "actieprijs": 1.75,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
@@ -217,42 +217,6 @@
       "actieprijs": 1.27,
       "inhoud_waarde": 350,
       "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lipton Ice Tea Sparkling Original",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.43,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kleenex Balsam Tissues",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.5,
-      "inhoud_waarde": 64,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kleenex Collection tissues",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.04,
-      "inhoud_waarde": 48,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kleenex Allergy Comfort Tissue",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.46,
-      "inhoud_waarde": 56,
-      "inhoud_unit": "stuks",
       "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
       "categorie": null
     }

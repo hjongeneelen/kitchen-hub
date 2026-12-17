@@ -2,7 +2,7 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-12-16T16:46:21.198193+00:00",
+  "updated_at": "2026-12-17T12:30:03.350992+00:00",
   "deals": [
     {
       "productnaam": "Hertog Ijs tiramisu",
@@ -50,6 +50,24 @@
       "categorie": null
     },
     {
+      "productnaam": "Calve Whisky cocktailsaus",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Calve Sambasaus",
+      "korting_tekst": "-61% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
       "productnaam": "Hertog Romige vanille",
       "korting_tekst": "-59% KORTING",
       "actieprijs": 1.99,
@@ -74,6 +92,24 @@
       "inhoud_waarde": 460,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m ma. 21 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Calve Knoflooksaus",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Campina Slagroom spuitbus",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.39,
+      "inhoud_waarde": 225,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
       "categorie": null
     },
     {
@@ -108,51 +144,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.4,
       "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 21 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Silvo Kerrie",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.4,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 21 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Silvo Kerrie pikant",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.4,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 21 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Silvo Italiaanse kruiden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.6,
-      "inhoud_waarde": 32,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 21 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel Koken bakken & braden vloeibaar",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m ma. 21 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko Gekruide Aardappel Chili Partjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.63,
-      "inhoud_waarde": 450,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m ma. 21 dec",
       "categorie": null

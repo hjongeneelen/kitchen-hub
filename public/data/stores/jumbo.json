@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-16T16:46:21.197425+00:00",
+  "updated_at": "2026-12-17T12:30:03.350318+00:00",
   "deals": [
     {
       "productnaam": "Robijn Stralend Wit 2.6L 52 Wasbeurten",
@@ -59,15 +59,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Jumbo Slagers Achterham ca. 110 g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.68,
-      "inhoud_waarde": 110,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Appelsientje Zwarte Bes 1 L",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.8,
@@ -109,33 +100,6 @@
       "actieprijs": 1.25,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Pepsi Zero Sugar 1 L",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Pepsi Frisdrank 0,5 L",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.88,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "MAGGI Ovenschotel Kruidenmix Bloemkool Room 57g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.98,
-      "inhoud_waarde": 57,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     }

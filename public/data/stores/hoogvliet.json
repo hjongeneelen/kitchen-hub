@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-16T16:46:21.196664+00:00",
+  "updated_at": "2026-12-17T12:30:03.349709+00:00",
   "deals": [
     {
       "productnaam": "WC-Eend Toiletblok clean marine",
@@ -99,15 +99,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.3,
       "inhoud_waarde": 900,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Pistache",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.93,
-      "inhoud_waarde": 825,
       "inhoud_unit": "ml",
       "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
       "categorie": null
