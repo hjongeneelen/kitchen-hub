@@ -2,59 +2,14 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-18T12:05:08.951506+00:00",
+  "updated_at": "2026-12-19T11:34:47.614921+00:00",
   "deals": [
     {
-      "productnaam": "Royal Club Ginger ale 0% suiker",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Pink grapefruit",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Ginger beer 0% suiker",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Bitter lemon 0% suiker",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Tonic 0% suiker",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Pepsi Cola zero lime",
-      "korting_tekst": "-70% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
+      "productnaam": "3G Professioneel Expert BBQ en oven spray",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 3,
+      "inhoud_unit": "gram",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
@@ -81,6 +36,15 @@
       "korting_tekst": "-65% KORTING",
       "actieprijs": 1.66,
       "inhoud_waarde": 240,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "3G Professioneel expert Schimmel- & aanslagreiniger",
+      "korting_tekst": "-64% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 3,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
@@ -115,7 +79,7 @@
     {
       "productnaam": "Royal Club Lemon soda",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
+      "actieprijs": 1.98,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
@@ -230,9 +194,27 @@
       "categorie": null
     },
     {
+      "productnaam": "3G Professioneel Expert Vlekverwijderaar",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 3,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Royal Club Spritz",
       "korting_tekst": "-58% KORTING",
-      "actieprijs": 0.99,
+      "actieprijs": 0.5,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Spritz",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 1.98,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
@@ -262,6 +244,15 @@
       "actieprijs": 0.99,
       "inhoud_waarde": null,
       "inhoud_unit": null,
+      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "3G Professioneel Expert Industrieel Ontstopper",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 3,
+      "inhoud_unit": "gram",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
@@ -353,6 +344,15 @@
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Almhof Plantaardige chocolademousse",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -815,7 +815,7 @@
       "categorie": null
     },
     {
-      "productnaam": "Hertog Hertog Pistache 825ml",
+      "productnaam": "Hertog Pistache",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.0,
       "inhoud_waarde": 825,
@@ -824,7 +824,7 @@
       "categorie": null
     },
     {
-      "productnaam": "Hertog Ijssalon sorbetijs framboos citroen",
+      "productnaam": "Hertog Framboos-Citroensorbet",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.93,
       "inhoud_waarde": 825,

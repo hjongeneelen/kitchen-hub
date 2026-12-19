@@ -2,7 +2,7 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-12-18T12:05:08.955292+00:00",
+  "updated_at": "2026-12-19T11:34:47.616831+00:00",
   "deals": [
     {
       "productnaam": "Hertog Ijs tiramisu",
@@ -146,6 +146,15 @@
       "inhoud_waarde": 40,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m ma. 21 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Vergeer Rasp gratin 45+",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.38,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": null,
       "categorie": null
     }
   ]

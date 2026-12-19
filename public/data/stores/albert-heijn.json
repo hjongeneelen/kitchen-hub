@@ -2,7 +2,7 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-18T12:05:08.956791+00:00",
+  "updated_at": "2026-12-19T11:34:47.618624+00:00",
   "deals": [
     {
       "productnaam": "Bolsius True scents geurtheelichten oud wood",
@@ -46,15 +46,6 @@
       "actieprijs": 2.0,
       "inhoud_waarde": 750,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 20 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Samyang Buldak spicy ramen cheese",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 70,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m zo. 20 dec",
       "categorie": null
     }
