@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-19T11:34:47.611864+00:00",
+  "updated_at": "2026-12-20T11:43:31.060998+00:00",
   "deals": [
     {
       "productnaam": "Heinz Tomatenblokjes Biologisch",
@@ -11,6 +11,24 @@
       "inhoud_waarde": 390,
       "inhoud_unit": "gram",
       "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Oliehoorn Mayonaise Brander",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Roomboter croissant",
+      "korting_tekst": "-61% KORTING",
+      "actieprijs": 0.33,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
     },
     {
@@ -41,15 +59,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Heinz tomato frito duo-pack",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 424,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Heinz Frito blokjes",
       "korting_tekst": "-59% KORTING",
       "actieprijs": 1.0,
@@ -59,12 +68,21 @@
       "categorie": null
     },
     {
-      "productnaam": "Heinz Tomato Frito Biologisch",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.0,
-      "inhoud_waarde": 350,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
+      "productnaam": "Oliehoorn Mayonaise",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Oliehoorn Curry",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
     },
     {
@@ -122,6 +140,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Carapelli Olijfolie Extra Vergine",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Ajax Limoen Allesreiniger",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.75,
@@ -131,57 +158,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Marne Groninger Mosterd Grof & Pittig",
+      "productnaam": "Komkommersalade",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 235,
+      "actieprijs": 1.0,
+      "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marne Franse Mosterd Mild",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marne Limburgse Mosterd Grof & Mild",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 235,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marne Honing Mosterd Zoet",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.95,
-      "inhoud_waarde": 235,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marne Dijon Mosterd Scherp",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.04,
-      "inhoud_waarde": 235,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marne grove mosterd alu tube",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.93,
-      "inhoud_waarde": 195,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
     },
     {
@@ -203,21 +185,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Appelsientje Fruitdrink Multivruchten",
+      "productnaam": "Kaas Mosterd Salade",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.14,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Marne Milde Franse Mosterd Saus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.27,
-      "inhoud_waarde": 350,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 13 dec. t/m za. 19 dec",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
     }
   ]

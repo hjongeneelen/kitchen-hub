@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-19T11:34:47.619021+00:00",
+  "generated_at": "2026-12-20T11:43:31.071511+00:00",
   "stores": [
-    {
-      "slug": "dirk",
-      "name": "Dirk",
-      "mode": "scan",
-      "deal_count": 36,
-      "updated_at": "2026-12-19T11:34:47.610288+00:00"
-    },
     {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
-      "deal_count": 24,
-      "updated_at": "2026-12-19T11:34:47.611864+00:00"
+      "deal_count": 21,
+      "updated_at": "2026-12-20T11:43:31.060998+00:00"
+    },
+    {
+      "slug": "dirk",
+      "name": "Dirk",
+      "mode": "scan",
+      "deal_count": 44,
+      "updated_at": "2026-12-20T11:43:31.062389+00:00"
     },
     {
       "slug": "hoogvliet",
       "name": "Hoogvliet",
       "mode": "scan",
-      "deal_count": 11,
-      "updated_at": "2026-12-19T11:34:47.613057+00:00"
+      "deal_count": 10,
+      "updated_at": "2026-12-20T11:43:31.063802+00:00"
     },
     {
       "slug": "jumbo",
       "name": "Jumbo",
       "mode": "scan",
       "deal_count": 11,
-      "updated_at": "2026-12-19T11:34:47.613989+00:00"
+      "updated_at": "2026-12-20T11:43:31.065241+00:00"
     },
     {
       "slug": "plus",
       "name": "Plus",
       "mode": "scan",
-      "deal_count": 95,
-      "updated_at": "2026-12-19T11:34:47.614921+00:00"
+      "deal_count": 91,
+      "updated_at": "2026-12-20T11:43:31.066374+00:00"
     },
     {
       "slug": "dekamarkt",
       "name": "Dekamarkt",
       "mode": "scan",
       "deal_count": 17,
-      "updated_at": "2026-12-19T11:34:47.616831+00:00"
+      "updated_at": "2026-12-20T11:43:31.069244+00:00"
     },
     {
       "slug": "aldi",
       "name": "Aldi",
       "mode": "scan",
       "deal_count": 1,
-      "updated_at": "2026-12-19T11:34:47.617806+00:00"
+      "updated_at": "2026-12-20T11:43:31.070316+00:00"
     },
     {
       "slug": "albert-heijn",
       "name": "Albert Heijn",
       "mode": "scan",
       "deal_count": 5,
-      "updated_at": "2026-12-19T11:34:47.618624+00:00"
+      "updated_at": "2026-12-20T11:43:31.071111+00:00"
     }
   ]
 }

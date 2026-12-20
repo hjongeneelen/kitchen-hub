@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-19T11:34:47.613057+00:00",
+  "updated_at": "2026-12-20T11:43:31.063802+00:00",
   "deals": [
     {
       "productnaam": "WC-Eend Toiletblok clean marine",
@@ -91,15 +91,6 @@
       "actieprijs": 2.99,
       "inhoud_waarde": 390,
       "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Vanille roomijs",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.3,
-      "inhoud_waarde": 900,
-      "inhoud_unit": "ml",
       "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
       "categorie": null
     }

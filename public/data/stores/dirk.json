@@ -2,330 +2,402 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-19T11:34:47.610288+00:00",
+  "updated_at": "2026-12-20T11:43:31.062389+00:00",
   "deals": [
     {
-      "productnaam": "Hertog Ijs pistache",
-      "korting_tekst": "-76% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 825,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Palmolive Aroma essences ultimate relax",
-      "korting_tekst": "-75% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijs aardbei meringue",
-      "korting_tekst": "-74% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 825,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Ijs pecan karamel vanille",
-      "korting_tekst": "-73% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 825,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Romige vanille",
-      "korting_tekst": "-69% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 900,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Slagroomijs",
-      "korting_tekst": "-68% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 900,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Robijn Wasverzachter paradise secret 38 wasbeurten",
+      "productnaam": "1 de Beste Gerookte zalm",
       "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 765,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Robijn Wasverzachter tropical 38 wasbeurten",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 765,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Rijst poke bowl",
-      "korting_tekst": "-64% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 375,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Palmolive Douchegel for men sport",
-      "korting_tekst": "-63% KORTING",
       "actieprijs": 0.99,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Palmolive Douchegel for men refreshing",
-      "korting_tekst": "-63% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Basmatirijst builtjes",
-      "korting_tekst": "-63% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drinkyoghurt aardbei banaan proteine",
-      "korting_tekst": "-62% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Risottorijst",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kwekkeboom Kalfsbitterballen voor in de oven 12 stuks",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Daily Chef Spaghetti",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Satesaus kant en klaar hot",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 325,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Basmatirijst",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 375,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Appelsientje Fruitdrink Mango",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Satesaus kant en klaar chinese stijl",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 325,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kwekkeboom Borrelsnacks bitterballen 12 stuks",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kwekkeboom Oven croquetten 4 stuks",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 280,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Remia Satesaus kant en klaar",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 325,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Rijst meer noten",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Beemster Kaas extra oud 48+ plakken",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.69,
-      "inhoud_waarde": 125,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel Margarine romig",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "John West Tonijnstukken in zonnebloemolie",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 110,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Danio Romige kwark mango kiwi banaan",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Zilvervliesrijst builtjes",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lassie Pandanrijst",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 0.89,
-      "inhoud_waarde": 375,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "John West Tonijnstukken in water",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 110,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Danio Kwark mango passievrucht",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Beemster Oude kaas 48+ plakken",
-      "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.69,
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
+      "geldig_tekst": "t/m za. 26 dec",
       "categorie": null
     },
     {
-      "productnaam": "Becel Original",
-      "korting_tekst": "-50% KORTING",
+      "productnaam": "1 de Beste Ciabattinas 4 st.",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.69,
+      "inhoud_waarde": 240,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Curry soep extra rijkgevuld",
+      "korting_tekst": "-64% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Kroon van Holland Oude kaas 48+ stuk",
+      "korting_tekst": "-64% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks Protein drink caramel hazelnut",
+      "korting_tekst": "-63% KORTING",
       "actieprijs": 0.99,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
       "categorie": null
     },
     {
-      "productnaam": "Philadelphia Extra proteine",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 175,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
+      "productnaam": "Unox Goulash soep extra rijkgevuld",
+      "korting_tekst": "-63% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
       "categorie": null
     },
     {
-      "productnaam": "Kwekkeboom Old Amsterdam oven bitterballen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.99,
+      "productnaam": "Unox Smaakfavoriet pittige zoete aardappel",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Tandpasta sensitive whitening",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Tandpasta sensitive fresh breath",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak tomaat groentesoep",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Pittige kip salade",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Beenham salade",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Knoflook molen",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 1.39,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Salade kipsate",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Salade ei jalapeno",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Kaas-mosterd salade",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Salade surimi krab",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak klassieke tomatensoep",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak romige mosterdsoep",
+      "korting_tekst": "-58% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Surinaamse vrije uitloopei salade",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Salade garnaal knoflook",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks Frappuccino caramel",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 0.99,
       "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak romige champignonsoep",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ola Magnum mini double gold caramel billionair 6 st.",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ola Magnum white",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 600,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Page Vochtig toiletpapier aloe vera",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 38,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Kip-kerrie salade",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 150,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Remia Tafelsaus burger",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Remia Tafelsaus shoarma",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Remia Tafelsaus chili squeeze",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks Chilled coffee oat caramel",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 220,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Leffe Bruin 0.0",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 3.49,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Remia Tafelsaus kruidige pinda",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ola Magnum almond",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 600,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Echte Enkhuizer Mini jodenkoek appeltaart",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 190,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Page Vochtig toiletpapier sensitive",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 38,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ola Magnum classic",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 600,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak Franse uiensoep",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak heldere kippensoep",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Echte Enkhuizer Jodekoek chocolade",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 323,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Soep in zak Chinese tomatensoep",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 1.69,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbeldrank Ananas & guave",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.19,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Ragout champignon",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.39,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bonne Maman Confiture viervruchten",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 370,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m za. 26 dec",
       "categorie": null
     }
   ]

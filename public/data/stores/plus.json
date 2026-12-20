@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-19T11:34:47.614921+00:00",
+  "updated_at": "2026-12-20T11:43:31.066374+00:00",
   "deals": [
     {
       "productnaam": "3G Professioneel Expert BBQ en oven spray",
@@ -338,7 +338,7 @@
       "categorie": null
     },
     {
-      "productnaam": "Sensodyne Gevoelgheid & Tandvlees Whitening",
+      "productnaam": "Sensodyne Gevoeligheid & Tandvlees Whitening",
       "korting_tekst": "-56% KORTING",
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
@@ -820,42 +820,6 @@
       "actieprijs": 3.0,
       "inhoud_waarde": 825,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Hertog Framboos-Citroensorbet",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.93,
-      "inhoud_waarde": 825,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Therme Mindful blossom foaming shower",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.15,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel ProActiv Drink original 8 stuks",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.83,
-      "inhoud_waarde": 8,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko Aardappel Gratin Tijm-Rozemarijn",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.0,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     }
