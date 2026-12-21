@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-20T11:43:31.063802+00:00",
+  "updated_at": "2026-12-21T14:26:10.631159+00:00",
   "deals": [
     {
       "productnaam": "WC-Eend Toiletblok clean marine",
@@ -29,6 +29,15 @@
       "inhoud_waarde": 12,
       "inhoud_unit": "stuks",
       "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Witte Reus Toiletblok self active hygiene",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 3.32,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
       "categorie": null
     },
     {
@@ -86,12 +95,75 @@
       "categorie": null
     },
     {
-      "productnaam": "De Ruijter Royale hagel",
+      "productnaam": "Dreft Wasverzachter pink bloom",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.99,
-      "inhoud_waarde": 390,
-      "inhoud_unit": "gram",
+      "inhoud_waarde": 880,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "7up Free",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.23,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Sisi Sinas zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.35,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Becel Original Vloeibare Bakboter",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.75,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hertog Vanille roomijs",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.3,
+      "inhoud_waarde": 900,
+      "inhoud_unit": "ml",
       "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Pepsi Zero",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.2,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Hertog Pistache",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.93,
+      "inhoud_waarde": 825,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bertolli Vloeibare Bakboter met Olijfolie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
       "categorie": null
     }
   ]

@@ -2,51 +2,177 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-20T11:43:31.071111+00:00",
+  "updated_at": "2026-12-21T14:26:10.635961+00:00",
   "deals": [
     {
-      "productnaam": "Bolsius True scents geurtheelichten oud wood",
+      "productnaam": "AH Excellent Black angus burger",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 18,
+      "actieprijs": 2.74,
+      "inhoud_waarde": 2,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m zo. 20 dec",
+      "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     },
     {
-      "productnaam": "Fever-Tree Blood orange ginger beer",
+      "productnaam": "AH Excellent Biefstuk",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
+      "actieprijs": 3.74,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "AH Excellent Ossenhaas",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.49,
+      "inhoud_waarde": 140,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "AH Excellent Biefstuk",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 5.99,
+      "inhoud_waarde": 280,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "AH Excellent Entrecote",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 7.24,
+      "inhoud_waarde": 320,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "AH Excellent Ribeye",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 8.99,
+      "inhoud_waarde": 360,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "AH Bavette",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 14.99,
+      "inhoud_waarde": 700,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil standaard helder E27 75W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 7.0,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kaars helder E14 40W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.2,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kogel helder E14 40W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.2,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Gouda's Glorie Slasaus zero 0% toegevoegde suikers",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.05,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 20 dec",
+      "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     },
     {
-      "productnaam": "Cafe Royal Lungo classico capsules",
+      "productnaam": "Philips Led fil kaars helder E14 25W",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.65,
-      "inhoud_waarde": 18,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m zo. 20 dec",
+      "actieprijs": 3.85,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     },
     {
-      "productnaam": "Mini Melts Ice cream balls cotton candy",
+      "productnaam": "AH Liefde & Passie OerDesem zonne rogge gesneden",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.1,
-      "inhoud_waarde": 70,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 20 dec",
+      "actieprijs": 1.6,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     },
     {
-      "productnaam": "Starbucks Caffe latte no added sugar ijskoffie",
+      "productnaam": "Philips Led fil kogel helder E27 40W",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 20 dec",
+      "actieprijs": 5.25,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kogel helder E14 25W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.85,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kogel helder E27 25W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.85,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kogel mat E14 25W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.45,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kogel mat E27 25W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.45,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "AH Liefde & Passie OerDesem pompoen gesneden",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.65,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     }
   ]

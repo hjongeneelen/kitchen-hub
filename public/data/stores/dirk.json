@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-20T11:43:31.062389+00:00",
+  "updated_at": "2026-12-21T14:26:10.629553+00:00",
   "deals": [
     {
       "productnaam": "1 de Beste Gerookte zalm",
@@ -239,6 +239,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Remia Tafelsaus cocktail",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "1 de Beste Kip-kerrie salade",
       "korting_tekst": "-55% KORTING",
       "actieprijs": 0.99,
@@ -284,6 +293,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Becel Margarine romig",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 225,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 22 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Leffe Bruin 0.0",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 3.49,
@@ -302,11 +320,29 @@
       "categorie": null
     },
     {
+      "productnaam": "Remia Tzatziki saus",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
       "productnaam": "Ola Magnum almond",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 2.99,
       "inhoud_waarde": 600,
       "inhoud_unit": "ml",
+      "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Peper zwart",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 1.39,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
       "geldig_tekst": "t/m za. 26 dec",
       "categorie": null
     },
@@ -371,6 +407,15 @@
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Becel Original",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 225,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 22 dec",
       "categorie": null
     },
     {

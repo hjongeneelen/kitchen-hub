@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-20T11:43:31.066374+00:00",
+  "updated_at": "2026-12-21T14:26:10.631926+00:00",
   "deals": [
     {
       "productnaam": "3G Professioneel Expert BBQ en oven spray",
@@ -50,15 +50,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Parodontax Strengthen & Protect Whitening",
-      "korting_tekst": "-62% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Parodontax Strenghten & Protect Freshmint",
       "korting_tekst": "-62% KORTING",
       "actieprijs": 3.33,
@@ -95,43 +86,7 @@
       "categorie": null
     },
     {
-      "productnaam": "Optimel Drinkyoghurt Prote�ne Bosbes Vanille",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drinkyoghurt Prote�ne Peer Perzik",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drinkyoghurt Prote�ne Aardbei Banaan",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Optimel Yoghurt bosvruchten 0% vet",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Yoghurt vanille 0% vet",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
@@ -149,47 +104,11 @@
       "categorie": null
     },
     {
-      "productnaam": "Optimel Drink Limited Edition 0% vet",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "NALYS Toiletpapier Soft Giga Pack",
       "korting_tekst": "-60% KORTING",
       "actieprijs": 9.58,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Tandpasta repair & protect",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Tandpasta repair & protect whitening",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Repair & protect extra fresh tandpasta",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
@@ -218,15 +137,6 @@
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Luxe sla Romaine",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -275,70 +185,7 @@
       "categorie": null
     },
     {
-      "productnaam": "Sensodyne Tandpasta complete protection",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Gevoeligheid & Tandvlees tandpasta",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Complete Protection Whitening",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Tandpasta rapid relief",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Sensodyne Tandpasta rapid Relief Whitening",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Parodontax Tandpasta protection whitening",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Parodontax Tandpasta complete protection fresh",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 3.33,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Gevoeligheid & Tandvlees Whitening",
       "korting_tekst": "-56% KORTING",
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
@@ -353,24 +200,6 @@
       "inhoud_waarde": 200,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drinkyoghurt vezels Mango Ananas 0%",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drinkyoghurt vezels Framboos Bosbes 0%",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
     {
@@ -405,69 +234,6 @@
       "korting_tekst": "-54% KORTING",
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drink Sinaasappel / Aardbei 0% vet",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drink aardbei-kers 0% vet",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drink framboos 0% vet",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drink limoen 0% vet",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drink mango-passievrucht 0% vet",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Luxe sla botersla",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Optimel Drink aardbei 0% vet",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
@@ -527,56 +293,11 @@
       "categorie": null
     },
     {
-      "productnaam": "Oral-B Pro-Expert Frisse Adem",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.44,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Pro-Expert deep clean",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.44,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Pro Expert Professional Protection",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.44,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Oral-B Tandenborstel Pro Clean",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.79,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Professional Tartare Control Cleaning",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.29,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Professional Sensitivity Protection",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.29,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
@@ -590,27 +311,9 @@
       "categorie": null
     },
     {
-      "productnaam": "Ecover Vaatwastabs all-in-one",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.17,
-      "inhoud_waarde": 420,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Oral-B Opzetborstel IO Black",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 12.49,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Opzetborstel cross action",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 13.99,
       "inhoud_waarde": null,
       "inhoud_unit": null,
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
@@ -635,15 +338,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Unox Soep In Zak Mosterdsoep",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": 570,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Campina Botergoud Roomboter 50%",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.28,
@@ -653,39 +347,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Aviko Aardappel Gratin Emmentaler-Room",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Unox Soep In Zak Ossenstaartsoep",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 570,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Campina Botergoud Bakken en braden",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.0,
       "inhoud_waarde": 200,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kneipp Douche Soft Skin",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.5,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
     {
@@ -716,24 +383,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Unox Soep in zak Klassieke tomatensoep",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.35,
-      "inhoud_waarde": 570,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko R�sti Rondjes Naturel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Eat Me Passievrucht",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.33,
@@ -752,27 +401,9 @@
       "categorie": null
     },
     {
-      "productnaam": "Beemster Signature Kaastapenade",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.9,
-      "inhoud_waarde": 140,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko Aardappelkroketjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Becel Original",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
+      "actieprijs": 1.8,
       "inhoud_waarde": 450,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
@@ -781,7 +412,7 @@
     {
       "productnaam": "Becel Light",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
+      "actieprijs": 1.8,
       "inhoud_waarde": 450,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
@@ -806,20 +437,47 @@
       "categorie": null
     },
     {
-      "productnaam": "Therme Mindful blossom shower satin",
+      "productnaam": "Hertog Framboos-Citroensorbet",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.65,
-      "inhoud_waarde": 200,
+      "actieprijs": 2.93,
+      "inhoud_waarde": 825,
       "inhoud_unit": "ml",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Becel ProActiv Drink original 8 stuks",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.9,
+      "inhoud_waarde": 8,
+      "inhoud_unit": "stuks",
       "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Hertog Pistache",
+      "productnaam": "Hertog Strawberry",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.0,
-      "inhoud_waarde": 825,
+      "inhoud_waarde": 750,
       "inhoud_unit": "ml",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "La Molisana Tomato Puree dubbel (blikje)",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.75,
+      "inhoud_waarde": 140,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Eat Me Vijgen vers",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.75,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     }
