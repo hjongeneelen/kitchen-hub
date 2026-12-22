@@ -2,51 +2,15 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-21T14:26:10.631926+00:00",
+  "updated_at": "2026-12-22T13:54:29.400599+00:00",
   "deals": [
-    {
-      "productnaam": "3G Professioneel Expert BBQ en oven spray",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 3,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "WC Eend Fresh disc refill Limited Edit",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "WC Eend Fresh Discs navul Lime Zest",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
     {
       "productnaam": "Wasa Knackebrot sesam gluten & lactosevrij",
       "korting_tekst": "-65% KORTING",
       "actieprijs": 1.66,
       "inhoud_waarde": 240,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "3G Professioneel expert Schimmel- & aanslagreiniger",
-      "korting_tekst": "-64% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 3,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -55,7 +19,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -64,16 +28,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Lemon soda",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.98,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -82,7 +37,7 @@
       "actieprijs": 1.66,
       "inhoud_waarde": 240,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -91,7 +46,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -100,7 +55,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -109,61 +64,7 @@
       "actieprijs": 9.58,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "3G Professioneel Expert Vlekverwijderaar",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 3,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Spritz",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 0.5,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Royal Club Spritz",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 1.98,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Korenlanders Pan Cristal",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Korenlanders Stokbrood bruin meergranen",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "3G Professioneel Expert Industrieel Ontstopper",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 3,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -172,7 +73,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -181,7 +82,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -190,7 +91,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -208,7 +109,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -217,7 +118,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -226,7 +127,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -235,7 +136,7 @@
       "actieprijs": 3.33,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -275,57 +176,12 @@
       "categorie": null
     },
     {
-      "productnaam": "PLUS Korenlanders Rustiek baguette zout&peper",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ecover Allesreiniger palmolievrij",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.42,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Tandenborstel Pro Clean",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.79,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Tandenborstel Pulsar Clean",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.29,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oral-B Opzetborstel IO Black",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 12.49,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "La Molisana Tagliatelle no 103",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.45,
       "inhoud_waarde": 500,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -334,7 +190,7 @@
       "actieprijs": 1.9,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -356,30 +212,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Becel Original",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 550,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Campina Grasboter gezouten",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.75,
       "inhoud_waarde": 225,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel Romig",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
     {
@@ -397,25 +235,7 @@
       "actieprijs": 1.35,
       "inhoud_waarde": 500,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel Original",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.8,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel Light",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.8,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -433,7 +253,7 @@
       "actieprijs": 3.1,
       "inhoud_waarde": 300,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -443,15 +263,6 @@
       "inhoud_waarde": 825,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel ProActiv Drink original 8 stuks",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.9,
-      "inhoud_waarde": 8,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
       "categorie": null
     },
     {
@@ -469,7 +280,7 @@
       "actieprijs": 0.75,
       "inhoud_waarde": 140,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen wo. 16-12-2026 t/m zo. 20-12-2026",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -478,6 +289,24 @@
       "actieprijs": 1.75,
       "inhoud_waarde": null,
       "inhoud_unit": null,
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Beemster Signature XO 48+ schuitje",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.4,
+      "inhoud_waarde": 220,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "La Molisana Conchiglie Rigate",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     }

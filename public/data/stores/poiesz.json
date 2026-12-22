@@ -2,10 +2,10 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-21T14:26:10.634407+00:00",
+  "updated_at": "2026-12-22T13:54:29.401537+00:00",
   "deals": [
     {
-      "productnaam": "Roomboter croissants",
+      "productnaam": "Roomboter croissant",
       "korting_tekst": "-61% KORTING",
       "actieprijs": 0.33,
       "inhoud_waarde": null,
@@ -14,10 +14,10 @@
       "categorie": null
     },
     {
-      "productnaam": "Echte Boter kuipjes",
+      "productnaam": "Echte Boter cups ongezouten",
       "korting_tekst": "-53% KORTING",
       "actieprijs": 1.0,
-      "inhoud_waarde": 10,
+      "inhoud_waarde": 100,
       "inhoud_unit": "gram",
       "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
@@ -181,6 +181,51 @@
       "actieprijs": 1.43,
       "inhoud_waarde": 750,
       "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Ginger Beer 0%",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Ginger ale",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Unox Smaakfavoriet Hollandse Aspergesoep",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.33,
+      "inhoud_waarde": 570,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Royal Club Ginger Ale 0% Suiker Fles",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.33,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "7-up regular",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.21,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
       "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
     }
