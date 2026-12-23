@@ -2,7 +2,7 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-22T13:54:29.404062+00:00",
+  "updated_at": "2026-12-23T13:12:23.651547+00:00",
   "deals": [
     {
       "productnaam": "AH Excellent Black angus burger",
@@ -152,51 +152,6 @@
       "productnaam": "Philips Led fil kogel mat E14 25W",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.45,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kogel mat E27 25W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.45,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "AH Liefde & Passie OerDesem pompoen gesneden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kaars mat E14 40W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.1,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kogel mat E27 40W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.1,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kaars E14 40W helder",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.0,
       "inhoud_waarde": null,
       "inhoud_unit": null,
       "geldig_tekst": "t/m zo. 27 dec",

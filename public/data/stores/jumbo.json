@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-22T13:54:29.402333+00:00",
+  "updated_at": "2026-12-23T13:12:23.649800+00:00",
   "deals": [
     {
       "productnaam": "Conimex Kroepoek Cassave 75g",
@@ -72,33 +72,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.2,
       "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Jumbo's Koffiepads Extra Dark 36 Stuks",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 248,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Jumbo's Koffiepads Dark Roast 36 Stuks",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 248,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Calve Saus Honey BBQ 320 ml",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.38,
-      "inhoud_waarde": 320,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null

@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-22T13:54:29.400599+00:00",
+  "updated_at": "2026-12-23T13:12:23.647617+00:00",
   "deals": [
     {
       "productnaam": "Wasa Knackebrot sesam gluten & lactosevrij",
@@ -11,6 +11,15 @@
       "inhoud_waarde": 240,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "PLUS Appels Goudreinet",
+      "korting_tekst": "-63% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -65,6 +74,24 @@
       "inhoud_waarde": null,
       "inhoud_unit": null,
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Marne Franse mosterdsaus mild",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Marne Honing mosterdsaus zoet",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -140,6 +167,69 @@
       "categorie": null
     },
     {
+      "productnaam": "Conimex Kroepoek Pittige cassave",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bavaria 0.0% Fruity Ros�",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.59,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Benediktiner Weissbier 0.0%",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.84,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandpasta sensation white",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.94,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "La Trappe Trappist Nillis 0.0%",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Conimex Kroepoek cassave",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandenborstel Slimsoft advanced",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "PLUS Korenlanders Kleintje desembrood volkoren maanzaad",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.99,
@@ -167,6 +257,15 @@
       "categorie": null
     },
     {
+      "productnaam": "La Trappe Trappist Epos 0.0%",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "PLUS Korenlanders Kleintje Desem Wit Zonnepit",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.99,
@@ -176,12 +275,120 @@
       "categorie": null
     },
     {
+      "productnaam": "Brouwerij 't IJ Vrijwit",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.28,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lowlander Non-Alc Citrus Blonde",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandenborstel triple action",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Aquafresh Clean&flex tandenborstel hard",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.82,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Aquafresh Mondspray",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.42,
+      "inhoud_waarde": 15,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "GIJS Grillworst stukje",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandpasta total original",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.54,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bavaria 0.0% Fruity Lemon Lime",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.12,
+      "inhoud_waarde": 1980,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Max white purple reveal tandpasta",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Mondwater sensitive",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Fuze Tea Peach hibiscus",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.43,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "La Molisana Tagliatelle no 103",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.45,
       "inhoud_waarde": 500,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Fuze Tea Mango chamomile",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.6,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -212,12 +419,39 @@
       "categorie": null
     },
     {
+      "productnaam": "The Flower Farm Smeren zonder palmolie 500g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.1,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Campina Grasboter gezouten",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.75,
       "inhoud_waarde": 225,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "The Flower Farm Bakken zonder palmolie",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Airwick Freshmatic luchtverfrisser navulling",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.15,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -239,6 +473,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Mora Oven & Airfryer Rundvlees Bitterballen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.5,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Campina Magere kwark banaan",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.23,
@@ -257,12 +500,30 @@
       "categorie": null
     },
     {
+      "productnaam": "Mora Mini's Mega Mix",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.58,
+      "inhoud_waarde": 962,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Hertog Framboos-Citroensorbet",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.93,
       "inhoud_waarde": 825,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ben&Jerry's Cookie dough s'wich up",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.98,
+      "inhoud_waarde": 465,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -284,30 +545,21 @@
       "categorie": null
     },
     {
-      "productnaam": "Eat Me Vijgen vers",
+      "productnaam": "Pepsi Cola zero lemon",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
-      "productnaam": "Beemster Signature XO 48+ schuitje",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.4,
-      "inhoud_waarde": 220,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "La Molisana Conchiglie Rigate",
+      "productnaam": "Proper Paprika lentil chips",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.25,
-      "inhoud_waarde": 500,
+      "inhoud_waarde": 85,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     }
   ]

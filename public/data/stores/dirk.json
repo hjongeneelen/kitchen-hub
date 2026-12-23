@@ -2,8 +2,26 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-22T13:54:29.398073+00:00",
+  "updated_at": "2026-12-23T13:12:23.637550+00:00",
   "deals": [
+    {
+      "productnaam": "Robijn Wasverzachter paradise secret 38 wasbeurten",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 765,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 29 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Robijn Wasverzachter tropical 38 wasbeurten",
+      "korting_tekst": "-67% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 765,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 29 dec",
+      "categorie": null
+    },
     {
       "productnaam": "1 de Beste Gerookte zalm",
       "korting_tekst": "-67% KORTING",
@@ -11,6 +29,15 @@
       "inhoud_waarde": 150,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks Macchiato chilled classic caramel",
+      "korting_tekst": "-66% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 29 dec",
       "categorie": null
     },
     {
@@ -293,15 +320,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Becel Margarine romig",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Leffe Bruin 0.0",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 3.49,
@@ -407,15 +425,6 @@
       "inhoud_waarde": 570,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Becel Original",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m di. 22 dec",
       "categorie": null
     },
     {
