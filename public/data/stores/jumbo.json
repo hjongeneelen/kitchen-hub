@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-23T13:12:23.649800+00:00",
+  "updated_at": "2026-12-24T13:21:29.806639+00:00",
   "deals": [
     {
       "productnaam": "Conimex Kroepoek Cassave 75g",
@@ -50,19 +50,19 @@
       "categorie": null
     },
     {
-      "productnaam": "Jumbo Runder Carpaccio 123 g",
+      "productnaam": "Sensodyne Extra Fresh Gel 75 ml Tube",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.1,
-      "inhoud_waarde": 123,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 27 dec",
+      "actieprijs": 3.0,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
     },
     {
-      "productnaam": "NIVEA Creme Blik - 250ml - Voor Gezicht, Handen en Lichaam - 48H Hydratatie - Bodycreme",
+      "productnaam": "Sensodyne Rapid Relief Whitening 75 ML",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.0,
-      "inhoud_waarde": 250,
+      "actieprijs": 3.75,
+      "inhoud_waarde": 75,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
@@ -74,6 +74,24 @@
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Sensodyne Complete Protection 75 ML",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.75,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Sensodyne Complete Protection Whitening 75 ML",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.75,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
     }
   ]

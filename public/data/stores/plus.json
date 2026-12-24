@@ -2,17 +2,8 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-23T13:12:23.647617+00:00",
+  "updated_at": "2026-12-24T13:21:29.805049+00:00",
   "deals": [
-    {
-      "productnaam": "Wasa Knackebrot sesam gluten & lactosevrij",
-      "korting_tekst": "-65% KORTING",
-      "actieprijs": 1.66,
-      "inhoud_waarde": 240,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
     {
       "productnaam": "PLUS Appels Goudreinet",
       "korting_tekst": "-63% KORTING",
@@ -176,7 +167,34 @@
       "categorie": null
     },
     {
+      "productnaam": "Conimex Kroepoek sate",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Yildriz Noorse mosterd dillesaus",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 265,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Bavaria 0.0% Fruity Ros�",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.59,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Peroni Nastro Azzuro 0.0 bier",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.59,
       "inhoud_waarde": 330,
@@ -208,6 +226,15 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandenborstel max white",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
       "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
@@ -275,6 +302,24 @@
       "categorie": null
     },
     {
+      "productnaam": "Chouffe 0.0% fles",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.02,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Van De Streek Playground",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.09,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Brouwerij 't IJ Vrijwit",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.28,
@@ -284,7 +329,34 @@
       "categorie": null
     },
     {
+      "productnaam": "Aquafresh Tandenborstel clean en flex medium",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lowlander Non-Alc I.P.A",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Lowlander Non-Alc Citrus Blonde",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Lowlander 0.00% Wit",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.29,
       "inhoud_waarde": 330,
@@ -320,6 +392,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Elmex Tandenborstel Sensitive Prof. Extra S.",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.44,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "GIJS Grillworst stukje",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.49,
@@ -348,6 +429,15 @@
     },
     {
       "productnaam": "Colgate Max white purple reveal tandpasta",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandpasta Max White One Charcoal",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.29,
       "inhoud_waarde": 75,
@@ -392,6 +482,15 @@
       "categorie": null
     },
     {
+      "productnaam": "Chocomel Plantaardig",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.75,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "categorie": null
+    },
+    {
       "productnaam": "Clipper Organic Green Tea Raspberry Mint",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.9,
@@ -407,6 +506,15 @@
       "inhoud_waarde": 225,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Mora Mini's Kipnuggets",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.0,
+      "inhoud_waarde": 550,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -533,6 +641,15 @@
       "inhoud_waarde": 750,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
+      "categorie": null
+    },
+    {
+      "productnaam": "Chocomel Vol",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.15,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
