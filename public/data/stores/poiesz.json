@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-24T13:21:29.806059+00:00",
+  "updated_at": "2026-12-25T13:10:24.628826+00:00",
   "deals": [
     {
       "productnaam": "Roomboter croissant",
@@ -10,6 +10,15 @@
       "actieprijs": 0.33,
       "inhoud_waarde": null,
       "inhoud_unit": null,
+      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Jean Baton Black Truffle Mayonnaise",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
       "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null
     },
@@ -59,100 +68,10 @@
       "categorie": null
     },
     {
-      "productnaam": "Aviko Zoete Aardapplefrites",
+      "productnaam": "Dove Go Fresh Cucumber & Green Tea",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.96,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Appelsientje Sinaasappelsap",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.56,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kaas Mosterd Salade",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
+      "actieprijs": 3.48,
       "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Appelsientje Zwarte Bes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.87,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Appelsientje Zontomaatje",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Noordertrots Jam Blauwe Bessen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.95,
-      "inhoud_waarde": 340,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Unox Extra Rijk Gevulde Tomaten Pastasoep",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 570,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Go-Tan Woksaus Chili - Garlic",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 240,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko Bistro Aardappelkroketjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.53,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Smoothie blauwe bes-framboos-zwarte bes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Go-Tan Woksaus Oyster - Garlic",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 240,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 20 dec. t/m za. 26 dec",
       "categorie": null

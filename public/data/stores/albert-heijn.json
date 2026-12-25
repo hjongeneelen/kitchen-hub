@@ -2,7 +2,7 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-24T13:21:29.807664+00:00",
+  "updated_at": "2026-12-25T13:10:24.630185+00:00",
   "deals": [
     {
       "productnaam": "AH Excellent Black angus burger",
@@ -64,78 +64,6 @@
       "actieprijs": 14.99,
       "inhoud_waarde": 700,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil standaard helder E27 75W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 7.0,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kaars helder E14 40W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.2,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kogel helder E14 40W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.2,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Gouda's Glorie Slasaus zero 0% toegevoegde suikers",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.05,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kaars helder E14 25W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.85,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "AH Liefde & Passie OerDesem zonne rogge gesneden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.6,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kogel helder E27 40W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Philips Led fil kogel helder E14 25W",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.85,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
       "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     }

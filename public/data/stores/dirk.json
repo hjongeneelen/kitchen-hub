@@ -2,26 +2,8 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-24T13:21:29.803160+00:00",
+  "updated_at": "2026-12-25T13:10:24.623991+00:00",
   "deals": [
-    {
-      "productnaam": "Robijn Wasverzachter paradise secret 38 wasbeurten",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 765,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 29 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Robijn Wasverzachter tropical 38 wasbeurten",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 765,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m di. 29 dec",
-      "categorie": null
-    },
     {
       "productnaam": "1 de Beste Gerookte zalm",
       "korting_tekst": "-67% KORTING",

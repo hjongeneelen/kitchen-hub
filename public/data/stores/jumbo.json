@@ -2,8 +2,17 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-24T13:21:29.806639+00:00",
+  "updated_at": "2026-12-25T13:10:24.629531+00:00",
   "deals": [
+    {
+      "productnaam": "Jumbo Blokjes Pompoen 400 g",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.75,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
     {
       "productnaam": "Conimex Kroepoek Cassave 75g",
       "korting_tekst": "-50% KORTING",
@@ -36,60 +45,6 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.85,
       "inhoud_waarde": 450,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nalys Blitz Keukenrol Papieren Verpakking 1 Rol",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.25,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Extra Fresh Gel 75 ml Tube",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.0,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Rapid Relief Whitening 75 ML",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.75,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Calve Saus Fles Kerrie 250 ml",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Complete Protection 75 ML",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.75,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sensodyne Complete Protection Whitening 75 ML",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.75,
-      "inhoud_waarde": 75,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
