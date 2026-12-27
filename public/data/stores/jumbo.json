@@ -2,7 +2,7 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-25T13:10:24.629531+00:00",
+  "updated_at": "2026-12-27T12:45:26.466931+00:00",
   "deals": [
     {
       "productnaam": "Jumbo Blokjes Pompoen 400 g",
@@ -20,33 +20,6 @@
       "inhoud_waarde": 75,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Jumbo's Linzen Tomatensoep 500 g",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sanex Skin Therapy Douchegel Atop Skin 450 ML",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.85,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sanex Skin Therapy Douchegel Dry Skin 450 ML",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.85,
-      "inhoud_waarde": 450,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
     }
   ]

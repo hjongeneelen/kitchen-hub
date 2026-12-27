@@ -2,8 +2,17 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-25T13:10:24.630185+00:00",
+  "updated_at": "2026-12-27T12:45:26.467594+00:00",
   "deals": [
+    {
+      "productnaam": "Van Delft Chocolade reep melkchocolade",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.24,
+      "inhoud_waarde": 120,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
     {
       "productnaam": "AH Excellent Black angus burger",
       "korting_tekst": "-50% KORTING",
@@ -64,6 +73,33 @@
       "actieprijs": 14.99,
       "inhoud_waarde": 700,
       "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil standaard helder E27 75W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 7.0,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kaars helder E14 40W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.2,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 27 dec",
+      "categorie": null
+    },
+    {
+      "productnaam": "Philips Led fil kogel helder E14 40W",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.2,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
       "geldig_tekst": "t/m zo. 27 dec",
       "categorie": null
     }
