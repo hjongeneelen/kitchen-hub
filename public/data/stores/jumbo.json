@@ -2,24 +2,195 @@
   "store": "Jumbo",
   "slug": "jumbo",
   "mode": "scan",
-  "updated_at": "2026-12-27T12:45:26.466931+00:00",
+  "updated_at": "2026-12-28T15:43:22.949297+00:00",
   "deals": [
     {
-      "productnaam": "Jumbo Blokjes Pompoen 400 g",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 27 dec",
+      "productnaam": "Taksi Sinaasappel 1,5 L",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
     },
     {
-      "productnaam": "Conimex Kroepoek Cassave 75g",
+      "productnaam": "Taksi Drakenfruit Geen suiker toegevoegd 1,5 L",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Jungle Fruit Geen Suiker Toegevoegd 1,5L",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Tropisch Fruit Geen Suiker Toegevoegd 1,5 L",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Exotisch Fruit 1,5 L",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Safari Fruit Geen Suiker Toegevoegd 1,5 L",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Taksi Tropisch Fruit 1,5 L",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Jumbo Rode Goudreinet Extra Voordeel 1,5 kg",
+      "korting_tekst": "-57% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Heinz Tomato Frito(r) Creations met gekarameliseerde uien & sjalotten",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.99,
-      "inhoud_waarde": 75,
+      "inhoud_waarde": null,
+      "inhoud_unit": null,
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Melitta CafeBar Selection Crema Gold Filterkoffie 250g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.49,
+      "inhoud_waarde": 250,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 27 dec",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ben & Jerry's Strawberry Doughnut-eee 393 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.2,
+      "inhoud_waarde": 393,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "L'OR Espresso Lungo Elegante Aluminium Capsules 10 Stuks 52 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.15,
+      "inhoud_waarde": 52,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Enjoy It - Chardonnay - Alcoholvrij <0,5% - 750 ML",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.0,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "L'OR Espresso Forza Aluminium Capsules 20 Stuks 104 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.1,
+      "inhoud_waarde": 104,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Mora Oven & Airfryer Rundvlees Bitterballen 300 g",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.5,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Apple Bandit Juicy Apple 0.0 Cider Fles 6 x 300ml",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.85,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Dors - Alcoholvrij Bier 0.0% - Blik - 6 x 330 ML",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.4,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Stelz Iced Tea Lemon 0.0% 250ML",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Starbucks by Nespresso House Blend Lungo 18 Koffiecapsules",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.0,
+      "inhoud_waarde": 94,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m zo. 3 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Stelz Sparkling Water Raspberry 0.0% 250ML",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.0,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Lavazza Espresso Decafe koffiecups 10 stuks",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.35,
+      "inhoud_waarde": 10,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
     }
   ]

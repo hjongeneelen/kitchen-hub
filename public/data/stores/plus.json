@@ -2,7 +2,7 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-27T12:45:26.460031+00:00",
+  "updated_at": "2026-12-28T15:43:22.947816+00:00",
   "deals": [
     {
       "productnaam": "PLUS Appels Goudreinet",
@@ -11,24 +11,6 @@
       "inhoud_waarde": 1000,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wasa Glutenvrije en Lactosevrije Kn�ckebr�d",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.66,
-      "inhoud_waarde": 240,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "NALYS Toiletpapier Soft Giga Pack",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 9.58,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -47,33 +29,6 @@
       "inhoud_waarde": 350,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Almhof Plantaardige chocolademousse",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oasis Tropical",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oasis Appel Peer",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -176,48 +131,12 @@
       "categorie": null
     },
     {
-      "productnaam": "PLUS Korenlanders Kleintje desembrood volkoren maanzaad",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Korenlanders Kleintje desembrood bruin meergranen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Rode uien gesneden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "La Trappe Trappist Epos 0.0%",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "PLUS Korenlanders Kleintje Desem Wit Zonnepit",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -383,15 +302,6 @@
       "categorie": null
     },
     {
-      "productnaam": "La Molisana Tagliatelle no 103",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Fuze Tea Mango chamomile",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.6,
@@ -410,24 +320,6 @@
       "categorie": null
     },
     {
-      "productnaam": "Campina Botergoud Roomboter 50%",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.28,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko Aardappel Gratin Emmentaler-Room",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "Mora Mini's Kipnuggets",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.0,
@@ -437,30 +329,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Campina Botergoud Bakken en braden",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
       "productnaam": "The Flower Farm Smeren zonder palmolie 500g",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.1,
       "inhoud_waarde": 500,
       "inhoud_unit": "gram",
       "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Campina Grasboter gezouten",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 225,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     },
     {
@@ -479,105 +353,6 @@
       "inhoud_waarde": 250,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko R�sti Rondjes Naturel",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Eat Me Passievrucht",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.33,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "La Molisana Gnocchi patata con spinaci",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Beemster Signature Kaastapenade",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.9,
-      "inhoud_waarde": 140,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Aviko Aardappelkroketjes",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.45,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Oven & Airfryer Rundvlees Bitterballen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "The Flower Farm Smeren zonder palm light",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.65,
-      "inhoud_waarde": 375,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ben&Jerry's Love Nut Hate",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.7,
-      "inhoud_waarde": 465,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "The Flower Farm Smeren zonder palm",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 375,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Gama Vloeibaar wasmiddel kleur 100sc",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 16.25,
-      "inhoud_waarde": 4500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Campina Magere kwark banaan",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.23,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen ma. 21-12-2026 t/m za. 26-12-2026",
       "categorie": null
     }
   ]

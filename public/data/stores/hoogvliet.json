@@ -2,96 +2,87 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-27T12:45:26.457085+00:00",
+  "updated_at": "2026-12-28T15:43:22.949998+00:00",
   "deals": [
     {
-      "productnaam": "WC-Eend Toiletblok clean marine",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 1.26,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "WC-Eend Toiletblok clean pine",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 1.26,
-      "inhoud_waarde": null,
-      "inhoud_unit": null,
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Parrano Stuk Robusto",
+      "productnaam": "Dreft Geurboosters white eternal garden",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.69,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "actieprijs": 4.0,
+      "inhoud_waarde": 720,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Calve Saus squeeze knoflook",
+      "productnaam": "Dreft Geurboosters pinketernal garden",
       "korting_tekst": "-60% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 430,
+      "actieprijs": 4.0,
+      "inhoud_waarde": 720,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Calve Hamburgersaus Knijpfles",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 430,
+      "productnaam": "Dreft Wasmiddel dark",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 4.6,
+      "inhoud_waarde": 945,
       "inhoud_unit": "ml",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Hellmann's Mayonaise",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 600,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
+      "productnaam": "Always Inlegkruisjes fresh & protect normal",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 2.33,
+      "inhoud_waarde": 58,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Dr. Oetker Paula vanillevla met chocoladevlekken",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "wo. 16 dec. t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dreft Wasverzachter pink bloom",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 880,
+      "productnaam": "Kuhne Kleine augurken zoet",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 1.19,
+      "inhoud_waarde": 370,
       "inhoud_unit": "ml",
-      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "7up Free",
+      "productnaam": "Omo Wasmiddel kleur",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Edet Keukenpapier superior",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.23,
+      "actieprijs": 4.99,
+      "inhoud_waarde": 6,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Mora Oven & Airfryer Mini Frikandellen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.35,
+      "inhoud_waarde": 20,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Sinaasappel mandarijn",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.48,
       "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sisi Sinas zero",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "ma. 21 dec. t/m zo. 27 dec",
+      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     }
   ]

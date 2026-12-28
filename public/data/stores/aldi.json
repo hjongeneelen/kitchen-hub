@@ -2,15 +2,15 @@
   "store": "Aldi",
   "slug": "aldi",
   "mode": "scan",
-  "updated_at": "2026-12-20T11:43:31.070316+00:00",
+  "updated_at": "2026-12-28T15:43:22.947280+00:00",
   "deals": [
     {
-      "productnaam": "GOLDEN SEAFOOD Gerookte Noorse zalm",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.79,
-      "inhoud_waarde": 100,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 20 dec",
+      "productnaam": "DE AFBAKKER Steenovenbroodjes",
+      "korting_tekst": "-66% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 4,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null
     }
   ]

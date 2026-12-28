@@ -2,13 +2,31 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-27T12:45:26.458114+00:00",
+  "updated_at": "2026-12-28T15:43:22.945203+00:00",
   "deals": [
+    {
+      "productnaam": "G'woon mini pizzabodems",
+      "korting_tekst": "-68% KORTING",
+      "actieprijs": 2.5,
+      "inhoud_waarde": 10,
+      "inhoud_unit": "stuks",
+      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
+      "categorie": null
+    },
     {
       "productnaam": "Duyvis Lay's patatje joppie",
       "korting_tekst": "-67% KORTING",
       "actieprijs": 0.33,
       "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Slagerskwaliteit salami",
+      "korting_tekst": "-62% KORTING",
+      "actieprijs": 1.5,
+      "inhoud_waarde": 150,
       "inhoud_unit": "gram",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
@@ -32,11 +50,11 @@
       "categorie": null
     },
     {
-      "productnaam": "No Fairytales paprika-chili tortilla",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
+      "productnaam": "G'woon zonnebloemolie",
+      "korting_tekst": "-56% KORTING",
+      "actieprijs": 1.25,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     },
@@ -54,7 +72,7 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.49,
       "inhoud_waarde": 20,
-      "inhoud_unit": "gram",
+      "inhoud_unit": "stuks",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     },
@@ -127,33 +145,6 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 250,
       "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kwekkeboom Oven & Airfryer Black Angus Bitterballe...",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.98,
-      "inhoud_waarde": 240,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerechten Trattoria Kipfilet Toscana",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.65,
-      "inhoud_waarde": 231,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Topking Kaastengels Oude Kaas",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.84,
-      "inhoud_waarde": 10,
-      "inhoud_unit": "stuks",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     }
