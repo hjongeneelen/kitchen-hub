@@ -2,31 +2,13 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-28T15:43:22.945203+00:00",
+  "updated_at": "2026-12-29T14:39:03.614529+00:00",
   "deals": [
-    {
-      "productnaam": "G'woon mini pizzabodems",
-      "korting_tekst": "-68% KORTING",
-      "actieprijs": 2.5,
-      "inhoud_waarde": 10,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
     {
       "productnaam": "Duyvis Lay's patatje joppie",
       "korting_tekst": "-67% KORTING",
       "actieprijs": 0.33,
       "inhoud_waarde": 40,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Slagerskwaliteit salami",
-      "korting_tekst": "-62% KORTING",
-      "actieprijs": 1.5,
-      "inhoud_waarde": 150,
       "inhoud_unit": "gram",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
@@ -50,15 +32,6 @@
       "categorie": null
     },
     {
-      "productnaam": "G'woon zonnebloemolie",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
       "productnaam": "Doritos lime flavour",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 1.2,
@@ -72,7 +45,7 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.49,
       "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
+      "inhoud_unit": "gram",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     },
@@ -126,6 +99,24 @@
       "korting_tekst": "-50% KORTING",
       "actieprijs": 3.43,
       "inhoud_waarde": 400,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Ananas-Meloen-Mangosap",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.4,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Sinaasappelsap",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.35,
+      "inhoud_waarde": 500,
       "inhoud_unit": "ml",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null

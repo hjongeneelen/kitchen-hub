@@ -2,33 +2,78 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-12-28T15:43:22.948717+00:00",
+  "updated_at": "2026-12-29T14:39:03.776490+00:00",
   "deals": [
     {
-      "productnaam": "DekaVers Salade gerookte zalm",
-      "korting_tekst": "-62% KORTING",
-      "actieprijs": 1.25,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
+      "productnaam": "Ola Magnum mini classic-almond-white",
+      "korting_tekst": "-55% KORTING",
+      "actieprijs": 3.99,
+      "inhoud_waarde": 550,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m ma. 4 jan",
       "categorie": null
     },
     {
-      "productnaam": "Campina Slagroom spuitbus",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.39,
-      "inhoud_waarde": 225,
+      "productnaam": "Jimmy's Original popcorn zout",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 80,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
+      "geldig_tekst": "t/m ma. 4 jan",
       "categorie": null
     },
     {
-      "productnaam": "Chio Chips salt",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.93,
-      "inhoud_waarde": 150,
+      "productnaam": "Jimmy's Original popcorn zoet & zout",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
+      "geldig_tekst": "t/m ma. 4 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Jimmy's Original popcorn zoet",
+      "korting_tekst": "-52% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 4 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Jimmy's Popcorn butter flavoured salt",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 80,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 4 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Mora Oven & airfryer mega mix 32 st.",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.45,
+      "inhoud_waarde": 624,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 4 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Silvo Mix voor macaroni",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.75,
+      "inhoud_waarde": 35,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 4 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Mora Oven&airfryer rundvlees bitterballen 30 st.",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.5,
+      "inhoud_waarde": 600,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m ma. 4 jan",
       "categorie": null
     }
   ]
