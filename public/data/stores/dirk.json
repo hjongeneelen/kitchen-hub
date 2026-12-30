@@ -2,15 +2,15 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-29T14:39:03.612913+00:00",
+  "updated_at": "2026-12-30T14:04:22.639800+00:00",
   "deals": [
     {
-      "productnaam": "1 de Beste Gerookte zalm",
-      "korting_tekst": "-67% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
+      "productnaam": "Hollandse garnalen",
+      "korting_tekst": "-69% KORTING",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 100,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
+      "geldig_tekst": "t/m wo. 30 dec",
       "categorie": null
     },
     {
@@ -59,15 +59,6 @@
       "categorie": null
     },
     {
-      "productnaam": "1 de Beste Beenham salade",
-      "korting_tekst": "-60% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Knorr Cup-a-soup mosterd 3 st.",
       "korting_tekst": "-59% KORTING",
       "actieprijs": 0.79,
@@ -83,33 +74,6 @@
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Salade kipsate",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Salade ei jalapeno",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Kaas-mosterd salade",
-      "korting_tekst": "-59% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
       "categorie": null
     },
     {
@@ -137,42 +101,6 @@
       "inhoud_waarde": 231,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Salade surimi krab",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Pittige kip salade",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Surinaamse vrije uitloopei salade",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
-      "productnaam": "1 de Beste Salade garnaal knoflook",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
       "categorie": null
     },
     {
@@ -266,15 +194,6 @@
       "categorie": null
     },
     {
-      "productnaam": "1 de Beste Kip-kerrie salade",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 150,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
-      "categorie": null
-    },
-    {
       "productnaam": "Starbucks Chilled coffee oat caramel",
       "korting_tekst": "-55% KORTING",
       "actieprijs": 0.99,
@@ -338,6 +257,24 @@
       "categorie": null
     },
     {
+      "productnaam": "Haribo Soda straws",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 180,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m vr. 1 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Haribo Happy cherries fizz",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m vr. 1 jan",
+      "categorie": null
+    },
+    {
       "productnaam": "Ola Magnum almond",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 2.99,
@@ -392,12 +329,12 @@
       "categorie": null
     },
     {
-      "productnaam": "Echte Enkhuizer Mini jodenkoek appeltaart",
+      "productnaam": "Haribo Fruitgom tongue",
       "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 190,
+      "actieprijs": 0.99,
+      "inhoud_waarde": 185,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
+      "geldig_tekst": "t/m vr. 1 jan",
       "categorie": null
     },
     {
@@ -434,15 +371,6 @@
       "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Echte Enkhuizer Jodekoek chocolade",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 323,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m ma. 28 dec",
       "categorie": null
     },
     {

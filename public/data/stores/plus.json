@@ -2,11 +2,11 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2026-12-29T14:39:03.616076+00:00",
+  "updated_at": "2026-12-30T14:04:22.643532+00:00",
   "deals": [
     {
       "productnaam": "PLUS Appels Goudreinet",
-      "korting_tekst": "-63% KORTING",
+      "korting_tekst": "-65% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
       "inhoud_unit": "gram",
@@ -19,7 +19,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 350,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -28,7 +28,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 350,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -55,7 +55,7 @@
       "actieprijs": 1.5,
       "inhoud_waarde": 265,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -64,7 +64,7 @@
       "actieprijs": 0.59,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -73,7 +73,43 @@
       "actieprijs": 0.59,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Rijstwafels gezouten biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.69,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Tarwezemelen bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.69,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Vegan caramel bar biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.74,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Vegan choco bar kokos biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.74,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -82,7 +118,7 @@
       "actieprijs": 0.84,
       "inhoud_waarde": 500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -91,7 +127,16 @@
       "actieprijs": 0.94,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Soda apple & elderflower",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 275,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -100,7 +145,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -109,7 +154,7 @@
       "actieprijs": 0.99,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -122,12 +167,66 @@
       "categorie": null
     },
     {
+      "productnaam": "BioToday Vegan ricecakes chocolate bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Soda pink grapefruit",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 275,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Soda white grape & cardamom",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 275,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Roggevlokken bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "RAW Organic Sports Protein Salted Caramel Bar Bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 47,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
       "productnaam": "Colgate Tandenborstel Slimsoft advanced",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 0.99,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "RAW Organic Sports Protein Chocolate Bar Bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 47,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -136,7 +235,16 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Roggemeel bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -145,7 +253,43 @@
       "actieprijs": 1.02,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Parelgerst bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.04,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Gerstevlokken bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.04,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Gepofte tarwe bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.04,
+      "inhoud_waarde": 150,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Kikkererwten bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.09,
+      "inhoud_waarde": 370,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -154,7 +298,25 @@
       "actieprijs": 1.09,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Nutrition Protein Lemonade - Peach",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.12,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Nutrition Protein Lemonade - Ice Tea Lem",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.12,
+      "inhoud_waarde": 330,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -163,7 +325,7 @@
       "actieprijs": 1.28,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -172,7 +334,16 @@
       "actieprijs": 1.29,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Less Carb Konjac Rijst - bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 270,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -181,7 +352,16 @@
       "actieprijs": 1.29,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food RAW Kokosrasp bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 125,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -190,7 +370,52 @@
       "actieprijs": 1.29,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Zuurkool & rode biet bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Lupinebonen bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 340,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Hummuschips sweet chili bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Pofmais bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Lijnzaadmix goji bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -199,7 +424,178 @@
       "actieprijs": 1.29,
       "inhoud_waarde": 330,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Lijnzaadmix chia sesam bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.29,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Lijnzaad goud/blond bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Gepofte spelt bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Viergranenvlokken bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Roggebrood bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Zuurkool & gember/kurkuma bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Polenta bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Speltbloem bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Spliterwten biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.34,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Vruchten-pittenmix bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 175,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Pastasaus arrabiata bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Vegan ricecakes choco-coco bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.54,
+      "inhoud_waarde": 105,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Crispy cracker original bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Gepofte rijst bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Kikkererwten biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Spread Veggie Tomato Bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 235,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Lijnzaad 500g - bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Spread veggie spinach - bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 235,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Cornflakes bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.59,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -208,7 +604,61 @@
       "actieprijs": 1.79,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Mayonaise zonder ei bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 235,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Sesamzaad zwart bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Appelchips bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Lijnzaadmeel biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Ontbijtgranenmix bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Rodebietensap bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -217,7 +667,160 @@
       "actieprijs": 1.82,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Pat� champignon bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 125,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Sesamzaad gepeld bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Koeken cranberry en kokos bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Rijstmeel bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Pindakaas crunchy biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Pindakaas fijn biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Dadels bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Paneermeel 400g - bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Nutrition Beef Jerky Original",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 50,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Nutrition Beef Jerky Teriyaki",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 50,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "XXL Nutrition Beef Jerky Peppered",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.84,
+      "inhoud_waarde": 50,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Less carb havermout bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.04,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Citroen amandelkoeken biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.19,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Pindakaas chili bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.19,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Tamari biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.29,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Rode linzencouscous bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.29,
+      "inhoud_waarde": 375,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Sultanarozijnen biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.29,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -226,7 +829,16 @@
       "actieprijs": 2.42,
       "inhoud_waarde": 15,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Sinaasappelsap bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.44,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -235,7 +847,34 @@
       "actieprijs": 2.44,
       "inhoud_waarde": null,
       "inhoud_unit": null,
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Less Carb Minicracker rozemarijn",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.44,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Less Carb Lijnzaadchips Kurkuma bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.44,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Less Carb Lijnzaadchips Chili bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.44,
+      "inhoud_waarde": 100,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -244,7 +883,7 @@
       "actieprijs": 2.49,
       "inhoud_waarde": 250,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -253,7 +892,70 @@
       "actieprijs": 2.54,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Cashewnoten biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.69,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Noten-vruchtenmix bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.69,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Druivensap bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Minicrackers kaas-pompoen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Kokoschips",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Spirulinapoeder",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 175,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Amandel-cashewnotenpasta biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.94,
+      "inhoud_waarde": 170,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -262,7 +964,25 @@
       "actieprijs": 3.12,
       "inhoud_waarde": 1980,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Seitan gekruid",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.19,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Pruimen zonder pit bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.19,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -271,7 +991,16 @@
       "actieprijs": 3.29,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Salademix Italiaans bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -280,7 +1009,7 @@
       "actieprijs": 3.29,
       "inhoud_waarde": 75,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -289,70 +1018,25 @@
       "actieprijs": 3.29,
       "inhoud_waarde": 400,
       "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Fuze Tea Peach hibiscus",
+      "productnaam": "Smaakt Pecannoten ongezouten bio",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.43,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Fuze Tea Mango chamomile",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.6,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Chocomel Plantaardig",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.75,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Mini's Kipnuggets",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.0,
-      "inhoud_waarde": 550,
+      "actieprijs": 3.79,
+      "inhoud_waarde": 170,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "The Flower Farm Smeren zonder palmolie 500g",
+      "productnaam": "Smaakt Zure kersen bio",
       "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.1,
-      "inhoud_waarde": 500,
+      "actieprijs": 3.94,
+      "inhoud_waarde": 225,
       "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "The Flower Farm Bakken zonder palmolie",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.0,
-      "inhoud_waarde": 750,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Airwick Freshmatic luchtverfrisser navulling",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.15,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
+      "geldig_tekst": "vanaf vr. 1 jan. t/m di. 5 jan",
       "categorie": null
     }
   ]

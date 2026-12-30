@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2026-12-29T14:39:03.774883+00:00",
+  "updated_at": "2026-12-30T14:04:22.646713+00:00",
   "deals": [
     {
       "productnaam": "Dreft Geurboosters white eternal garden",
@@ -54,33 +54,6 @@
       "korting_tekst": "-53% KORTING",
       "actieprijs": 3.29,
       "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Edet Keukenpapier superior",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.99,
-      "inhoud_waarde": 6,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Oven & Airfryer Mini Frikandellen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.35,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "stuks",
-      "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Dubbelfrisss Sinaasappel mandarijn",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.48,
-      "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
       "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null

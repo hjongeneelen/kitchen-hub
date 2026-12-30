@@ -2,7 +2,7 @@
   "store": "Vomar",
   "slug": "vomar",
   "mode": "scan",
-  "updated_at": "2026-12-29T14:39:03.885208+00:00",
+  "updated_at": "2026-12-30T14:04:22.648400+00:00",
   "deals": [
     {
       "productnaam": "Lassie Basmati Rijst",
@@ -10,15 +10,6 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 375,
       "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ben & Jerry's Brookieees & Cream",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.65,
-      "inhoud_waarde": 465,
-      "inhoud_unit": "ml",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     }

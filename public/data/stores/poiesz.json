@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-29T14:39:03.614529+00:00",
+  "updated_at": "2026-12-30T14:04:22.641522+00:00",
   "deals": [
     {
       "productnaam": "Duyvis Lay's patatje joppie",
@@ -28,114 +28,6 @@
       "actieprijs": 3.0,
       "inhoud_waarde": 16,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Doritos lime flavour",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.2,
-      "inhoud_waarde": 185,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Oven & Airfryer Mini Frikandellen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 20,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "HG Sanitair Schimmel-, Vocht- & Weerplekkenreinige...",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 5.66,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "DubbelFrisss 1kcal Witte Druiven-Citroen",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.51,
-      "inhoud_waarde": 1500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elmex Anti-Caries Tandpasta",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.7,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elmex Sensitive Professional Tandpasta",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 4.0,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elmex Anti-Caries Junior Tandpasta",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.87,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elmex Sensitive Tandspoeling",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 3.43,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ananas-Meloen-Mangosap",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.4,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Sinaasappelsap",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.35,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Elmex Anti-Caries Peuter Tandpasta",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.29,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Kwekkeboom Oven & Airfryer Old Amsterdam Bitterbal...",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 250,
-      "inhoud_unit": "gram",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     }
