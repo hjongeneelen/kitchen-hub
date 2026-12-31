@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2026-12-30T14:04:22.639800+00:00",
+  "updated_at": "2026-12-31T13:58:23.129789+00:00",
   "deals": [
     {
       "productnaam": "Hollandse garnalen",
@@ -460,15 +460,6 @@
       "actieprijs": 1.99,
       "inhoud_waarde": 25,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lenor Geurparels robijn jasmijn",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 155,
-      "inhoud_unit": "gram",
       "geldig_tekst": "t/m vr. 1 jan",
       "categorie": null
     }

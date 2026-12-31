@@ -2,7 +2,7 @@
   "store": "Poiesz",
   "slug": "poiesz",
   "mode": "scan",
-  "updated_at": "2026-12-30T14:04:22.641522+00:00",
+  "updated_at": "2026-12-31T13:58:23.131378+00:00",
   "deals": [
     {
       "productnaam": "Duyvis Lay's patatje joppie",
@@ -28,6 +28,15 @@
       "actieprijs": 3.0,
       "inhoud_waarde": 16,
       "inhoud_unit": "stuks",
+      "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "No Fairytales paprika-chili tortilla",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 40,
+      "inhoud_unit": "gram",
       "geldig_tekst": "zo. 27 dec. t/m za. 2 jan",
       "categorie": null
     }

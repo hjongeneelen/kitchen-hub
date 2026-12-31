@@ -2,8 +2,80 @@
   "store": "Dekamarkt",
   "slug": "dekamarkt",
   "mode": "scan",
-  "updated_at": "2026-12-30T14:04:22.647578+00:00",
+  "updated_at": "2026-12-31T13:58:23.133143+00:00",
   "deals": [
+    {
+      "productnaam": "Dubbelfrisss Zure Mat & Groene Appel 1kcal",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Appel-perzik 1kcal",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Framboos-cranberry 1kcal",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Appel-perzik",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Sinaasappel-mandarijn",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Witte druif-citroen",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Framboos-cranberry",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Dubbelfrisss Witte druiven citroen 1kcl",
+      "korting_tekst": "-65% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
     {
       "productnaam": "Ola Magnum mini classic-almond-white",
       "korting_tekst": "-55% KORTING",
@@ -11,6 +83,60 @@
       "inhoud_waarde": 550,
       "inhoud_unit": "ml",
       "geldig_tekst": "t/m ma. 4 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Healthy People Granaatappel",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Healthy People Kokoswater",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Healthy People Blauwe bosbes - framboos",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Healthy People Cranberry",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Healthy People Kokoswater ananas",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
+      "categorie": null
+    },
+    {
+      "productnaam": "Healthy People Golden kiwi",
+      "korting_tekst": "-53% KORTING",
+      "actieprijs": 1.49,
+      "inhoud_waarde": 1000,
+      "inhoud_unit": "ml",
+      "geldig_tekst": null,
       "categorie": null
     },
     {
