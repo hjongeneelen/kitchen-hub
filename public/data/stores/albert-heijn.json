@@ -2,40 +2,13 @@
   "store": "Albert Heijn",
   "slug": "albert-heijn",
   "mode": "scan",
-  "updated_at": "2026-12-31T13:58:23.138629+00:00",
+  "updated_at": "2027-01-01T14:36:37.935640+00:00",
   "deals": [
-    {
-      "productnaam": "Claro Reep 100% extra dark",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 80,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Claro Reep 85% dark",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 80,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
     {
       "productnaam": "Van Delft Chocolade reep melkchocolade",
       "korting_tekst": "-50% KORTING",
       "actieprijs": 2.24,
       "inhoud_waarde": 120,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m zo. 3 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Santa Maria Rock salt",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 2.49,
-      "inhoud_waarde": 140,
       "inhoud_unit": "gram",
       "geldig_tekst": "t/m zo. 3 jan",
       "categorie": null

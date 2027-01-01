@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-31T13:58:23.138955+00:00",
+  "generated_at": "2027-01-01T14:36:37.935892+00:00",
   "stores": [
     {
       "slug": "dirk",
       "name": "Dirk",
       "mode": "scan",
-      "deal_count": 51,
-      "updated_at": "2026-12-31T13:58:23.129789+00:00"
+      "deal_count": 52,
+      "updated_at": "2027-01-01T14:36:37.930165+00:00"
     },
     {
       "slug": "poiesz",
       "name": "Poiesz",
       "mode": "scan",
       "deal_count": 4,
-      "updated_at": "2026-12-31T13:58:23.131378+00:00"
+      "updated_at": "2027-01-01T14:36:37.931305+00:00"
     },
     {
       "slug": "aldi",
       "name": "Aldi",
       "mode": "scan",
       "deal_count": 1,
-      "updated_at": "2026-12-31T13:58:23.132309+00:00"
+      "updated_at": "2027-01-01T14:36:37.931866+00:00"
     },
     {
       "slug": "dekamarkt",
       "name": "Dekamarkt",
       "mode": "scan",
       "deal_count": 19,
-      "updated_at": "2026-12-31T13:58:23.133143+00:00"
+      "updated_at": "2027-01-01T14:36:37.932395+00:00"
     },
     {
       "slug": "plus",
       "name": "Plus",
       "mode": "scan",
-      "deal_count": 98,
-      "updated_at": "2026-12-31T13:58:23.134350+00:00"
+      "deal_count": 100,
+      "updated_at": "2027-01-01T14:36:37.933022+00:00"
     },
     {
       "slug": "jumbo",
       "name": "Jumbo",
       "mode": "scan",
       "deal_count": 13,
-      "updated_at": "2026-12-31T13:58:23.136109+00:00"
+      "updated_at": "2027-01-01T14:36:37.934062+00:00"
     },
     {
       "slug": "hoogvliet",
       "name": "Hoogvliet",
       "mode": "scan",
       "deal_count": 6,
-      "updated_at": "2026-12-31T13:58:23.137009+00:00"
+      "updated_at": "2027-01-01T14:36:37.934585+00:00"
     },
     {
       "slug": "vomar",
       "name": "Vomar",
       "mode": "scan",
       "deal_count": 4,
-      "updated_at": "2026-12-31T13:58:23.137851+00:00"
+      "updated_at": "2027-01-01T14:36:37.935102+00:00"
     },
     {
       "slug": "albert-heijn",
       "name": "Albert Heijn",
       "mode": "scan",
-      "deal_count": 4,
-      "updated_at": "2026-12-31T13:58:23.138629+00:00"
+      "deal_count": 1,
+      "updated_at": "2027-01-01T14:36:37.935640+00:00"
     }
   ]
 }
