@@ -2,7 +2,7 @@
   "store": "Hoogvliet",
   "slug": "hoogvliet",
   "mode": "scan",
-  "updated_at": "2027-01-01T14:36:37.934585+00:00",
+  "updated_at": "2027-01-02T13:08:33.925738+00:00",
   "deals": [
     {
       "productnaam": "Dreft Geurboosters white eternal garden",
@@ -50,11 +50,11 @@
       "categorie": null
     },
     {
-      "productnaam": "Omo Wasmiddel kleur",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 3.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
+      "productnaam": "Edet Keukenpapier superior",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.99,
+      "inhoud_waarde": 6,
+      "inhoud_unit": "stuks",
       "geldig_tekst": "ma. 28 dec. t/m di. 5 jan",
       "categorie": null
     }

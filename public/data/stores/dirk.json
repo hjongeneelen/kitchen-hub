@@ -2,7 +2,7 @@
   "store": "Dirk",
   "slug": "dirk",
   "mode": "scan",
-  "updated_at": "2027-01-01T14:36:37.930165+00:00",
+  "updated_at": "2027-01-02T13:08:33.921417+00:00",
   "deals": [
     {
       "productnaam": "Hollandse garnalen",
@@ -23,39 +23,21 @@
       "categorie": null
     },
     {
-      "productnaam": "Oatly Haverdrank matcha",
+      "productnaam": "Brand IPA 0.0%",
       "korting_tekst": "-66% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "3G Professioneel Schimmel- & aanslagreiniger",
-      "korting_tekst": "-64% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 500,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Starbucks Protein drink caramel hazelnut",
-      "korting_tekst": "-63% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 330,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Lenor Geurparels zeebries",
-      "korting_tekst": "-62% KORTING",
       "actieprijs": 2.99,
-      "inhoud_waarde": 155,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Brand Weizen 0.0%",
+      "korting_tekst": "-61% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -64,7 +46,16 @@
       "actieprijs": 0.79,
       "inhoud_waarde": 45,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Affligem Blond 0.0%",
+      "korting_tekst": "-60% KORTING",
+      "actieprijs": 2.99,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -73,70 +64,43 @@
       "actieprijs": 0.79,
       "inhoud_waarde": 60,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "3G Professioneel Vlekverwijderaar",
+      "productnaam": "Dubbelfrisss Ananas mango boost",
       "korting_tekst": "-59% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 500,
+      "actieprijs": 0.89,
+      "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Hak Brusselse spruitjes",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 1.49,
-      "inhoud_waarde": 680,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "productnaam": "Dubbelfrisss Bosvruchten appel boost",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 2,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Mora Oven kipnuggets 14 stuks",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 280,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "productnaam": "Dubbelfrisss Appel perzik boost",
+      "korting_tekst": "-59% KORTING",
+      "actieprijs": 0.89,
+      "inhoud_waarde": 1500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Knorr Trattoria kipfilet toscana",
-      "korting_tekst": "-58% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 231,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerecht zuid-afrikaanse bobotie",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 309,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerecht griekse kofta",
-      "korting_tekst": "-57% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 303,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Starbucks Frappuccino caramel",
-      "korting_tekst": "-56% KORTING",
+      "productnaam": "Melkunie Vla bolletjes aardbei",
+      "korting_tekst": "-59% KORTING",
       "actieprijs": 0.99,
-      "inhoud_waarde": 250,
+      "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -145,88 +109,7 @@
       "actieprijs": 0.79,
       "inhoud_waarde": 51,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Oven mini frikandellen 20 stuks",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 400,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerecht surinaamse roti",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 230,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerecht italiaanse risotto",
-      "korting_tekst": "-56% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 257,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oatly Barista kokos",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ola Magnum mini double gold caramel billionair 6 st.",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 330,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ola Magnum white",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 600,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Starbucks Chilled coffee oat caramel",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 220,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oatly Haver barista caramel flavour",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oatly Barista edition hafer oat vanilla flavour",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -235,70 +118,34 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 630,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Mora Oven hapjes mix 16 stuks",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 320,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Mini mix 12 stuks",
-      "korting_tekst": "-55% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 240,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Leffe Bruin 0.0",
+      "productnaam": "Twix Hazelnoot 5-pack",
       "korting_tekst": "-54% KORTING",
-      "actieprijs": 3.49,
-      "inhoud_waarde": 330,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "actieprijs": 1.99,
+      "inhoud_waarde": 230,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Haribo Soda straws",
+      "productnaam": "Quaker Cruesli zero suger choc",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Melkunie Vla rum rozijnen",
       "korting_tekst": "-54% KORTING",
       "actieprijs": 0.99,
-      "inhoud_waarde": 180,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Haribo Happy cherries fizz",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 200,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ola Magnum almond",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 600,
+      "inhoud_waarde": 1000,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Mora Oven & Airfryer bitterballen 12 stuks",
-      "korting_tekst": "-54% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -307,16 +154,25 @@
       "actieprijs": 1.99,
       "inhoud_waarde": 25,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Knorr Wereldgerecht mexiaanse tacos",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 136,
+      "productnaam": "Quaker Cruesli strawberry & peach zero sugar",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 400,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "Quaker Cruesli Zero sugar rozijn & hazelnoot",
+      "korting_tekst": "-54% KORTING",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -325,43 +181,7 @@
       "actieprijs": 1.29,
       "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oatly Haverdrank bio plantaardig",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Haribo Fruitgom tongue",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 185,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Ola Magnum classic",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 2.99,
-      "inhoud_waarde": 600,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Piccolinis prosciutto 9 stuks",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.69,
-      "inhoud_waarde": 270,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -370,34 +190,16 @@
       "actieprijs": 1.29,
       "inhoud_waarde": 1500,
       "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
-      "productnaam": "Oatly Haverdrank barista edition plantaardig",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Piccolinis mozzarella tomaat 9 stuks",
-      "korting_tekst": "-52% KORTING",
-      "actieprijs": 1.69,
-      "inhoud_waarde": 270,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Oatly Haverdrink barista bio",
+      "productnaam": "Quaker Cruesli Zero sugar naturel",
       "korting_tekst": "-51% KORTING",
-      "actieprijs": 1.29,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "ml",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "actieprijs": 1.79,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -406,7 +208,16 @@
       "actieprijs": 0.99,
       "inhoud_waarde": 1000,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
+      "categorie": null
+    },
+    {
+      "productnaam": "1 de Beste Champignon roerbakgroente",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 0.99,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -415,7 +226,7 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 680,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -424,43 +235,7 @@
       "actieprijs": 1.49,
       "inhoud_waarde": 720,
       "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Wagner Piccolinis salami, 9 stuks",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.69,
-      "inhoud_waarde": 270,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerecht thaise kip siam",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 300,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Nestle Hot chocolate mix",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 160,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
-      "categorie": null
-    },
-    {
-      "productnaam": "Knorr Wereldgerecht lasagne bolognese",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 1.99,
-      "inhoud_waarde": 192,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     },
     {
@@ -469,7 +244,7 @@
       "actieprijs": 1.99,
       "inhoud_waarde": 25,
       "inhoud_unit": "stuks",
-      "geldig_tekst": "t/m vr. 1 jan",
+      "geldig_tekst": "t/m di. 5 jan",
       "categorie": null
     }
   ]

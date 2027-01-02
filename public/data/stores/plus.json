@@ -2,17 +2,8 @@
   "store": "Plus",
   "slug": "plus",
   "mode": "scan",
-  "updated_at": "2027-01-01T14:36:37.933022+00:00",
+  "updated_at": "2027-01-02T13:08:33.926468+00:00",
   "deals": [
-    {
-      "productnaam": "PLUS Appels Goudreinet",
-      "korting_tekst": "-65% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 1000,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
     {
       "productnaam": "Marne Franse mosterdsaus mild",
       "korting_tekst": "-59% KORTING",
@@ -29,24 +20,6 @@
       "inhoud_waarde": 350,
       "inhoud_unit": "ml",
       "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
-      "categorie": null
-    },
-    {
-      "productnaam": "Conimex Kroepoek Pittige cassave",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
-      "categorie": null
-    },
-    {
-      "productnaam": "Conimex Kroepoek sate",
-      "korting_tekst": "-53% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -155,15 +128,6 @@
       "inhoud_waarde": null,
       "inhoud_unit": null,
       "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
-      "categorie": null
-    },
-    {
-      "productnaam": "Conimex Kroepoek cassave",
-      "korting_tekst": "-50% KORTING",
-      "actieprijs": 0.99,
-      "inhoud_waarde": 75,
-      "inhoud_unit": "gram",
-      "geldig_tekst": "alleen zo. 27-12-2026 t/m do. 31-12-2026",
       "categorie": null
     },
     {
@@ -901,6 +865,186 @@
       "actieprijs": 2.69,
       "inhoud_waarde": 200,
       "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Noten-vruchtenmix bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.69,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Druivensap bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 750,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Minicrackers kaas-pompoen",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Kokoschips",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Spirulinapoeder",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.79,
+      "inhoud_waarde": 175,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Amandel-cashewnotenpasta biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 2.94,
+      "inhoud_waarde": 170,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Bavaria 0.0% Fruity Lemon Lime",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.12,
+      "inhoud_waarde": 1980,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Seitan gekruid",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.19,
+      "inhoud_waarde": 350,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Pruimen zonder pit bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.19,
+      "inhoud_waarde": 250,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Max white purple reveal tandpasta",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Salademix Italiaans bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 300,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Colgate Tandpasta Max White One Charcoal",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 75,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Elmex Mondwater sensitive",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.29,
+      "inhoud_waarde": 400,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Pecannoten ongezouten bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.79,
+      "inhoud_waarde": 170,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Smaakt Zure kersen bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 3.94,
+      "inhoud_waarde": 225,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "Raw Organic Food Gojibessen biologisch",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.04,
+      "inhoud_waarde": 200,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Hazelnootpasta bio",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 4.34,
+      "inhoud_waarde": 170,
+      "inhoud_unit": "gram",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Premium Gember-Wortel drankje",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 6.14,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Ginger cranberry premium drink",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 6.14,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
+      "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
+      "categorie": null
+    },
+    {
+      "productnaam": "BioToday Ginger premium drink",
+      "korting_tekst": "-50% KORTING",
+      "actieprijs": 6.14,
+      "inhoud_waarde": 500,
+      "inhoud_unit": "ml",
       "geldig_tekst": "alleen vr. 01-01-2027 t/m di. 05-01-2027",
       "categorie": null
     }
